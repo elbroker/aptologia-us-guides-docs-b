@@ -1,0 +1,84 @@
+---
+title: "Palo Alto, CA: 1.4% of Homes Are Worth Under $200,000"
+description: "1.4% of owner-occupied homes in Palo Alto, CA are worth less than $200,000."
+---
+
+# Palo Alto, CA: 1.4% of Homes Are Worth Under $200,000
+
+*1.4% of owner-occupied homes in Palo Alto, CA are worth less than $200,000.*
+
+According to Aptologia, 1.4% of owner-occupied homes in Palo Alto, CA are worth less than $200,000. (https://www.aptologia.com/us/housing-studies/homes-under-200000/palo-alto-ca)
+
+## Homes worth less than $200,000 in Palo Alto, CA
+
+1.4% of owner-occupied homes in Palo Alto, CA are worth less than $200,000.
+
+## Key findings
+
+- The figure is lower than in California, 6.9%, and lower than in the United States, 27.2%.
+- It ranks 3 of 876 cities with 50,000 people or more, from lowest to highest.
+- The range goes from 1.0% in Cupertino, CA to 94.4% in Youngstown, OH.
+SVG
+
+### Copy this chart to your site
+
+<a href="https://www.aptologia.com/us/housing-studies/homes-under-200000/palo-alto-ca"><img src="https://www.aptologia.com/us/charts/homes-under-200000/palo-alto-ca.svg" alt="Homes worth less than $200,000: Palo Alto, CA" style="max-width:100%;height:auto"></a><p>Source: <a href="https://www.aptologia.com/us/housing-studies/homes-under-200000/palo-alto-ca">Aptologia</a></p>
+
+## Nearby cities
+
+| Place | Homes worth less than $200,000 |
+| --- | --- |
+| Mountain View, CA | 4.7% |
+| Sunnyvale, CA | 5.8% |
+| Cupertino, CA | 1.0% |
+| Redwood City, CA | 3.8% |
+| Santa Clara, CA | 2.4% |
+| Fremont, CA | 3.0% |
+| Milpitas, CA | 1.6% |
+| San Mateo, CA | 1.7% |
+| Union City, CA | 6.9% |
+| Hayward, CA | 6.1% |
+
+## The figures behind it
+
+|  | Palo Alto, CA | California | U.S. |
+| --- | --- | --- | --- |
+| Typical household income | $231,101 | $99,122 | $80,734 |
+| Typical rent with utilities | $3,484 | $2,036 | $1,413 |
+| Typical 1-bedroom rent | $2,760 | $1,780 | $1,235 |
+| Typical 2-bedroom rent | – | $2,103 | $1,407 |
+| Typical home value | – | $734,700 | $332,700 |
+| Typical property tax | – | $5,124 | $3,119 |
+
+## How we calculated it
+
+Owner-occupied homes valued by their owners below $200,000, out of all owner-occupied homes. Mobile homes count.
+
+“Typical” means the median: half are above it and half below. Survey figures have a margin of error, larger in smaller places.
+
+## Download the data
+
+CSV file for every state, county and city
+
+You can republish these figures and charts if you credit Aptologia with a link to this page.
+
+## Related
+
+The salary you need to rent aloneRenters who spend 30% or more of income on rentRenters who spend half their income on rentHomes sitting emptyHomes built before 1960Homes built since 2020Workers who travel an hour or moreDays a year spent commutingPeople who work from homeRentals that cost $2,000 or moreMillion-dollar homesOwners without a mortgageHouseholds that rent their homeWhat is left of $50,000 after taxes and rentWhat is left of $100,000 after taxes and rentHouseholds without a carHomes with four or more bedroomsHouseholds in the same home since before 2000Homes that are detached housesWhat ten years of rent add up toHours of work to pay the rentHousing statistics: Palo Alto, CACaliforniaNational studyAll studies
+
+## Frequently asked questions
+
+### Can I use these figures in an article?
+
+You can republish these figures and charts if you credit Aptologia with a link to this page.
+
+### How old is the data?
+
+The local figures come from the Census survey for 2020–2024, the latest one that covers every city and county.
+
+## Sources
+
+- U.S. Census Bureau, American Community Survey 2020–2024, five-year estimates.
+## How to cite this
+
+Aptologia (December 2026). Homes worth less than $200,000 in Palo Alto, CA. https://www.aptologia.com/us/housing-studies/homes-under-200000/palo-alto-ca
