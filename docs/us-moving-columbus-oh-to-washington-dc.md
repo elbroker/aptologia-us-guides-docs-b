@@ -1,0 +1,117 @@
+---
+title: "Moving from Columbus, OH to Washington, D.C., DC: Cost of Living Compared"
+description: "If you move from Columbus, OH to Washington, D.C., DC, rent is 81% higher (median asking rent: $2,350 a month against $1,299). Overall prices are 14% "
+---
+
+# Moving from Columbus, OH to Washington, D.C., DC: Cost of Living Compared
+
+*If you move from Columbus, OH to Washington, D.C., DC, rent is 81% higher (median asking rent: $2,350 a month against $1,299). Overall prices are 14% higher, so $66,000 a year in Columbus, OH goes about as far as $75,000 in Washington, D.C., DC. The two cities are about 327 miles apart.*
+
+According to Aptologia, if you move from Columbus, OH to Washington, D.C., DC, rent is 81% higher (median asking rent: $2,350 a month against $1,299). (https://www.aptologia.com/us/moving/columbus-oh-to-washington-dc)
+
+United States · Compare cities
+
+## Moving from Columbus, OH to Washington, D.C., DC
+
+If you move from Columbus, OH to Washington, D.C., DC, rent is 81% higher (median asking rent: $2,350 a month against $1,299). Overall prices are 14% higher, so $66,000 a year in Columbus, OH goes about as far as $75,000 in Washington, D.C., DC. The two cities are about 327 miles apart.
+
++81%rent+14%overall prices+191%home value327 mistraight-line distance
+
+## Columbus, OH vs. Washington, D.C., DC
+
+|  | Columbus, OH | Washington, D.C., DC | Change in Washington, D.C. |
+| --- | --- | --- | --- |
+| Median asking rent | $1,299 | $2,350 | +81% |
+| Typical rent paid | $1,295 | $1,954 | +51% |
+| Two-bedroom rent paid | $1,339 | $2,083 | +56% |
+| Home value | $252,900 | $737,100 | +191% |
+| Property tax a year | $3,341 | $4,312 | +29% |
+| Property tax as a share of home value | 1.32% | 0.58% |  |
+| Household income | $66,082 | $109,870 | +66% |
+| Overall prices (U.S. = 100) | 94.8 | 107.7 | +14% |
+| Own their home | 44% | 42% |  |
+| Commute, one way | 22 min | 30 min |  |
+| People (2025) | 938,396 | 693,645 |  |
+
+## Salary you need in Washington, D.C., DC
+
+| If you earn in Columbus, OH | You need in Washington, D.C., DC |
+| --- | --- |
+| $50,000 | $56,800 |
+| $66,000 | $75,000 |
+| $75,000 | $85,200 |
+| $100,000 | $113,600 |
+| $150,000 | $170,400 |
+
+Based on Regional Price Parities for the Columbus, OH metro area (94.8) and the Washington-Arlington-Alexandria, DC-VA-MD-WV metro area (107.7), where the U.S. average is 100. They cover all prices, including housing. State and local income taxes are not included.
+
+## Income you need to rent or buy
+
+| Income a year | Columbus, OH | Washington, D.C., DC |
+| --- | --- | --- |
+| To rent | $52,000 | $94,000 |
+| To buy a typical home | $66,700 | $175,100 |
+
+Renting: 30% of income goes to rent. Buying: 20% down, a 30-year loan at 6.5%, property tax included, and 28% of income for the payment. Insurance is extra. Moving costs are not included.
+
+Find my apartmentWe search in Washington, D.C., DC for you and confirm it’s still available.
+
+## Plan your move
+
+- Apartments for rent in Washington, D.C., DC
+- Homes for sale in Washington, D.C., DC
+- Columbus, OH vs. Washington, D.C., DC: cost of living
+- Moving from Washington, D.C., DC to Columbus, OH
+- Moving checklist
+- Cost of living calculator: Washington, D.C., DC
+- Cost of living calculator: Columbus, OH
+- Best places to live in District of Columbia
+- Best places to live in Ohio
+- Cost of living in Washington, D.C., DC
+- Property tax in Washington, D.C., DC
+## Cheapest big cities to move to from Columbus, OH
+
+- Brownsville, TX (prices 85.3)
+- Laredo, TX (prices 86.4)
+- Columbus, GA (prices 87.3)
+- Little Rock, AR (prices 88.6)
+- Tulsa, OK (prices 88.7)
+- El Paso, TX (prices 89.5)
+- Mobile, AL (prices 89.5)
+- Oklahoma City, OK (prices 89.8)
+- Augusta, GA (prices 89.9)
+- Winston-Salem, NC (prices 90.0)
+## Other moves from Columbus, OH
+
+- Columbus, OH to Cincinnati, OH
+- Columbus, OH to Akron, OH
+- Columbus, OH to Toledo, OH
+- Columbus, OH to Cleveland, OH
+- Columbus, OH to Fort Wayne, IN
+- Columbus, OH to Lexington, KY
+- Columbus, OH to Pittsburgh, PA
+- Columbus, OH to Detroit, MI
+## Questions
+
+### Is it cheaper to live in Washington, D.C., DC than in Columbus, OH?
+
+If you move from Columbus, OH to Washington, D.C., DC, rent is 81% higher (median asking rent: $2,350 a month against $1,299). Overall prices are 14% higher, so $66,000 a year in Columbus, OH goes about as far as $75,000 in Washington, D.C., DC. The two cities are about 327 miles apart.
+
+### How much do I need to earn in Washington, D.C., DC to live like I do in Columbus, OH?
+
+About $75,000 a year for every $66,000 you earn in Columbus, OH, based on overall prices.
+
+### Is property tax higher in Washington, D.C., DC?
+
+No. Owners in Washington, D.C., DC pay about 0.58% of the home value a year, against 1.32% in Columbus, OH.
+
+### How far is Washington, D.C., DC from Columbus, OH?
+
+About 327 miles in a straight line. Driving distance is longer.
+
+Sources: asking rents from homes listed on December 18, 2026; U.S. Census Bureau, American Community Survey 5-year estimates (2020–2024); population estimates for July 1, 2025; Bureau of Economic Analysis, Regional Price Parities (2024).
+
+- Ver en español
+Original page with full data and charts: https://www.aptologia.com/us/moving/columbus-oh-to-washington-dc
+
+Aptología
