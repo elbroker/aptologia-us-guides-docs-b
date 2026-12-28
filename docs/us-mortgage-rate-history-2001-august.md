@@ -1,0 +1,51 @@
+---
+title: "Mortgage Rates in August 2001: 6.95% for 30 Years"
+description: "The average 30-year fixed mortgage rate in August 2001 was 6.95%, against 8.03% a year earlier. A $300,000 loan cost $1,986 a month."
+---
+
+# Mortgage Rates in August 2001: 6.95% for 30 Years
+
+*The average 30-year fixed mortgage rate in August 2001 was 6.95%, against 8.03% a year earlier. A $300,000 loan cost $1,986 a month.*
+
+According to Aptologia, the average 30-year fixed mortgage rate in August 2001 was 6.95%, against 8.03% a year earlier. ([Aptologia](https://www.aptologia.com/us/mortgage-rate-history/2001/august))
+
+## Mortgage rates in August 2001
+
+The average 30-year fixed mortgage rate in August 2001 was 6.95%, against 8.03% a year earlier. A $300,000 loan cost $1,986 a month.
+
+## Week by week
+
+| Week | 30-year fixed | 15-year fixed |
+| --- | --- | --- |
+| August 3, 2001 | 7.00% | 6.54% |
+| August 10, 2001 | 7.00% | 6.54% |
+| August 17, 2001 | 6.92% | 6.48% |
+| August 24, 2001 | 6.91% | 6.47% |
+| August 31, 2001 | 6.92% | 6.47% |
+
+## What it meant for a buyer
+
+| Loan | Payment then | Payment at 7.21% |
+| --- | --- | --- |
+| $100,000 | $662 | $679 |
+| $200,000 | $1,324 | $1,359 |
+| $300,000 | $1,986 | $2,038 |
+| $400,000 | $2,648 | $2,718 |
+| $500,000 | $3,310 | $3,397 |
+
+## Related
+
+July 2001September 2001All of 200120002002Mortgage rate historyMortgage rates this weekMortgage payment by amountU.S. housing data
+
+## Frequently asked questions
+
+### What were mortgage rates in August 2001?
+
+The average 30-year fixed mortgage rate in August 2001 was 6.95%, against 8.03% a year earlier. A $300,000 loan cost $1,986 a month.
+
+## Sources
+
+- Freddie Mac, Primary Mortgage Market Survey, weekly averages. Year and month figures are simple averages of the weeks.
+## How to cite this
+
+Aptologia (December 2026). Mortgage rates in August 2001. https://www.aptologia.com/us/mortgage-rate-history/2001/august

@@ -1,0 +1,50 @@
+---
+title: "Mortgage Rates in September 2008: 6.04% for 30 Years"
+description: "The average 30-year fixed mortgage rate in September 2008 was 6.04%, against 6.38% a year earlier. A $300,000 loan cost $1,806 a month."
+---
+
+# Mortgage Rates in September 2008: 6.04% for 30 Years
+
+*The average 30-year fixed mortgage rate in September 2008 was 6.04%, against 6.38% a year earlier. A $300,000 loan cost $1,806 a month.*
+
+According to Aptologia, the average 30-year fixed mortgage rate in September 2008 was 6.04%, against 6.38% a year earlier. ([Aptologia](https://www.aptologia.com/us/mortgage-rate-history/2008/september))
+
+## Mortgage rates in September 2008
+
+The average 30-year fixed mortgage rate in September 2008 was 6.04%, against 6.38% a year earlier. A $300,000 loan cost $1,806 a month.
+
+## Week by week
+
+| Week | 30-year fixed | 15-year fixed |
+| --- | --- | --- |
+| September 4, 2008 | 6.35% | 5.90% |
+| September 11, 2008 | 5.93% | 5.54% |
+| September 18, 2008 | 5.78% | 5.35% |
+| September 25, 2008 | 6.09% | 5.77% |
+
+## What it meant for a buyer
+
+| Loan | Payment then | Payment at 7.21% |
+| --- | --- | --- |
+| $100,000 | $602 | $679 |
+| $200,000 | $1,204 | $1,359 |
+| $300,000 | $1,806 | $2,038 |
+| $400,000 | $2,408 | $2,718 |
+| $500,000 | $3,010 | $3,397 |
+
+## Related
+
+August 2008October 2008All of 200820072009Mortgage rate historyMortgage rates this weekMortgage payment by amountU.S. housing data
+
+## Frequently asked questions
+
+### What were mortgage rates in September 2008?
+
+The average 30-year fixed mortgage rate in September 2008 was 6.04%, against 6.38% a year earlier. A $300,000 loan cost $1,806 a month.
+
+## Sources
+
+- Freddie Mac, Primary Mortgage Market Survey, weekly averages. Year and month figures are simple averages of the weeks.
+## How to cite this
+
+Aptologia (December 2026). Mortgage rates in September 2008. https://www.aptologia.com/us/mortgage-rate-history/2008/september

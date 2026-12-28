@@ -1,0 +1,50 @@
+---
+title: "Mortgage Rates in July 2023: 6.84% for 30 Years"
+description: "The average 30-year fixed mortgage rate in July 2023 was 6.84%, against 5.41% a year earlier. A $300,000 loan cost $1,964 a month."
+---
+
+# Mortgage Rates in July 2023: 6.84% for 30 Years
+
+*The average 30-year fixed mortgage rate in July 2023 was 6.84%, against 5.41% a year earlier. A $300,000 loan cost $1,964 a month.*
+
+According to Aptologia, the average 30-year fixed mortgage rate in July 2023 was 6.84%, against 5.41% a year earlier. ([Aptologia](https://www.aptologia.com/us/mortgage-rate-history/2023/july))
+
+## Mortgage rates in July 2023
+
+The average 30-year fixed mortgage rate in July 2023 was 6.84%, against 5.41% a year earlier. A $300,000 loan cost $1,964 a month.
+
+## Week by week
+
+| Week | 30-year fixed | 15-year fixed |
+| --- | --- | --- |
+| July 6, 2023 | 6.81% | 6.24% |
+| July 13, 2023 | 6.96% | 6.30% |
+| July 20, 2023 | 6.78% | 6.06% |
+| July 27, 2023 | 6.81% | 6.11% |
+
+## What it meant for a buyer
+
+| Loan | Payment then | Payment at 7.21% |
+| --- | --- | --- |
+| $100,000 | $655 | $679 |
+| $200,000 | $1,309 | $1,359 |
+| $300,000 | $1,964 | $2,038 |
+| $400,000 | $2,618 | $2,718 |
+| $500,000 | $3,273 | $3,397 |
+
+## Related
+
+June 2023August 2023All of 202320222024Mortgage rate historyMortgage rates this weekMortgage payment by amountU.S. housing data
+
+## Frequently asked questions
+
+### What were mortgage rates in July 2023?
+
+The average 30-year fixed mortgage rate in July 2023 was 6.84%, against 5.41% a year earlier. A $300,000 loan cost $1,964 a month.
+
+## Sources
+
+- Freddie Mac, Primary Mortgage Market Survey, weekly averages. Year and month figures are simple averages of the weeks.
+## How to cite this
+
+Aptologia (December 2026). Mortgage rates in July 2023. https://www.aptologia.com/us/mortgage-rate-history/2023/july

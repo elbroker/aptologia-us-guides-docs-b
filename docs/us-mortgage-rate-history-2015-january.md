@@ -1,0 +1,50 @@
+---
+title: "Mortgage Rates in January 2015: 3.67% for 30 Years"
+description: "The average 30-year fixed mortgage rate in January 2015 was 3.67%, against 4.43% a year earlier. A $300,000 loan cost $1,376 a month."
+---
+
+# Mortgage Rates in January 2015: 3.67% for 30 Years
+
+*The average 30-year fixed mortgage rate in January 2015 was 3.67%, against 4.43% a year earlier. A $300,000 loan cost $1,376 a month.*
+
+According to Aptologia, the average 30-year fixed mortgage rate in January 2015 was 3.67%, against 4.43% a year earlier. ([Aptologia](https://www.aptologia.com/us/mortgage-rate-history/2015/january))
+
+## Mortgage rates in January 2015
+
+The average 30-year fixed mortgage rate in January 2015 was 3.67%, against 4.43% a year earlier. A $300,000 loan cost $1,376 a month.
+
+## Week by week
+
+| Week | 30-year fixed | 15-year fixed |
+| --- | --- | --- |
+| January 8, 2015 | 3.73% | 3.05% |
+| January 15, 2015 | 3.66% | 2.98% |
+| January 22, 2015 | 3.63% | 2.93% |
+| January 29, 2015 | 3.66% | 2.98% |
+
+## What it meant for a buyer
+
+| Loan | Payment then | Payment at 7.21% |
+| --- | --- | --- |
+| $100,000 | $459 | $679 |
+| $200,000 | $917 | $1,359 |
+| $300,000 | $1,376 | $2,038 |
+| $400,000 | $1,834 | $2,718 |
+| $500,000 | $2,293 | $3,397 |
+
+## Related
+
+December 2014February 2015All of 201520142016Mortgage rate historyMortgage rates this weekMortgage payment by amountU.S. housing data
+
+## Frequently asked questions
+
+### What were mortgage rates in January 2015?
+
+The average 30-year fixed mortgage rate in January 2015 was 3.67%, against 4.43% a year earlier. A $300,000 loan cost $1,376 a month.
+
+## Sources
+
+- Freddie Mac, Primary Mortgage Market Survey, weekly averages. Year and month figures are simple averages of the weeks.
+## How to cite this
+
+Aptologia (December 2026). Mortgage rates in January 2015. https://www.aptologia.com/us/mortgage-rate-history/2015/january
