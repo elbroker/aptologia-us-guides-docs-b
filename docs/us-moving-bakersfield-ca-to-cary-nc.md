@@ -1,0 +1,117 @@
+---
+title: "Moving from Bakersfield, CA to Cary, NC: Cost of Living Compared"
+description: "If you move from Bakersfield, CA to Cary, NC, rent is 26% higher (median asking rent: $1,895 a month against $1,505). Overall prices are 7% lower, so "
+---
+
+# Moving from Bakersfield, CA to Cary, NC: Cost of Living Compared
+
+*If you move from Bakersfield, CA to Cary, NC, rent is 26% higher (median asking rent: $1,895 a month against $1,505). Overall prices are 7% lower, so $81,000 a year in Bakersfield, CA goes about as far as $75,300 in Cary, NC. The two cities are about 2,244 miles apart.*
+
+According to Aptologia, if you move from Bakersfield, CA to Cary, NC, rent is 26% higher (median asking rent: $1,895 a month against $1,505). ([Moving from Bakersfield, CA to Cary, NC: Cost of Living Compared](https://www.aptologia.com/us/moving/bakersfield-ca-to-cary-nc))
+
+United States · Compare cities
+
+## Moving from Bakersfield, CA to Cary, NC
+
+If you move from Bakersfield, CA to Cary, NC, rent is 26% higher (median asking rent: $1,895 a month against $1,505). Overall prices are 7% lower, so $81,000 a year in Bakersfield, CA goes about as far as $75,300 in Cary, NC. The two cities are about 2,244 miles apart.
+
++26%rent−7%overall prices+56%home value2,244 mistraight-line distance
+
+## Bakersfield, CA vs. Cary, NC
+
+|  | Bakersfield, CA | Cary, NC | Change in Cary |
+| --- | --- | --- | --- |
+| Median asking rent | $1,505 | $1,895 | +26% |
+| Typical rent paid | $1,472 | $1,738 | +18% |
+| Two-bedroom rent paid | $1,327 | $1,699 | +28% |
+| Home value | $371,700 | $580,200 | +56% |
+| Property tax a year | $3,619 | $4,142 | +14% |
+| Property tax as a share of home value | 0.97% | 0.71% |  |
+| Household income | $80,540 | $134,905 | +68% |
+| Overall prices (U.S. = 100) | 103.2 | 95.9 | −7% |
+| Own their home | 61% | 67% |  |
+| Commute, one way | 24 min | 22 min |  |
+| People (2025) | 422,165 | 183,582 |  |
+
+## Salary you need in Cary, NC
+
+| If you earn in Bakersfield, CA | You need in Cary, NC |
+| --- | --- |
+| $50,000 | $46,500 |
+| $75,000 | $69,700 |
+| $81,000 | $75,300 |
+| $100,000 | $92,900 |
+| $150,000 | $139,400 |
+
+Based on Regional Price Parities for the Bakersfield-Delano, CA metro area (103.2) and the Raleigh-Cary, NC metro area (95.9), where the U.S. average is 100. They cover all prices, including housing. State and local income taxes are not included.
+
+## Income you need to rent or buy
+
+| Income a year | Bakersfield, CA | Cary, NC |
+| --- | --- | --- |
+| To rent | $60,200 | $75,800 |
+| To buy a typical home | $93,500 | $140,500 |
+
+Renting: 30% of income goes to rent. Buying: 20% down, a 30-year loan at 6.5%, property tax included, and 28% of income for the payment. Insurance is extra. Moving costs are not included.
+
+Find my apartmentWe search in Cary, NC for you and confirm it’s still available.
+
+## Plan your move
+
+- Apartments for rent in Cary, NC
+- Homes for sale in Cary, NC
+- Bakersfield, CA vs. Cary, NC: cost of living
+- Moving from Cary, NC to Bakersfield, CA
+- Moving checklist
+- Cost of living calculator: Cary, NC
+- Cost of living calculator: Bakersfield, CA
+- Best places to live in North Carolina
+- Best places to live in California
+- Cost of living in Cary, NC
+- Property tax in Cary, NC
+## Cheapest big cities to move to from Bakersfield, CA
+
+- Brownsville, TX (prices 85.3)
+- Laredo, TX (prices 86.4)
+- Columbus, GA (prices 87.3)
+- Little Rock, AR (prices 88.6)
+- Tulsa, OK (prices 88.7)
+- El Paso, TX (prices 89.5)
+- Mobile, AL (prices 89.5)
+- Oklahoma City, OK (prices 89.8)
+- Augusta, GA (prices 89.9)
+- Winston-Salem, NC (prices 90.0)
+## Other moves from Bakersfield, CA
+
+- Bakersfield, CA to Santa Clarita, CA
+- Bakersfield, CA to Oxnard, CA
+- Bakersfield, CA to Glendale, CA
+- Bakersfield, CA to Los Angeles, CA
+- Bakersfield, CA to Fresno, CA
+- Bakersfield, CA to Long Beach, CA
+- Bakersfield, CA to Ontario, CA
+- Bakersfield, CA to Fontana, CA
+## Questions
+
+### Is it cheaper to live in Cary, NC than in Bakersfield, CA?
+
+If you move from Bakersfield, CA to Cary, NC, rent is 26% higher (median asking rent: $1,895 a month against $1,505). Overall prices are 7% lower, so $81,000 a year in Bakersfield, CA goes about as far as $75,300 in Cary, NC. The two cities are about 2,244 miles apart.
+
+### How much do I need to earn in Cary, NC to live like I do in Bakersfield, CA?
+
+About $75,300 a year for every $81,000 you earn in Bakersfield, CA, based on overall prices.
+
+### Is property tax higher in Cary, NC?
+
+No. Owners in Cary, NC pay about 0.71% of the home value a year, against 0.97% in Bakersfield, CA.
+
+### How far is Cary, NC from Bakersfield, CA?
+
+About 2,244 miles in a straight line. Driving distance is longer.
+
+Sources: asking rents from homes listed on December 18, 2026; U.S. Census Bureau, American Community Survey 5-year estimates (2020–2024); population estimates for July 1, 2025; Bureau of Economic Analysis, Regional Price Parities (2024).
+
+- Ver en español
+Original page with full data and charts: https://www.aptologia.com/us/moving/bakersfield-ca-to-cary-nc
+
+Aptología

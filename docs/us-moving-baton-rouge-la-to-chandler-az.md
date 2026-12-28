@@ -1,0 +1,116 @@
+---
+title: "Moving from Baton Rouge, LA to Chandler, AZ: Cost of Living Compared"
+description: "If you move from Baton Rouge, LA to Chandler, AZ, rent is 92% higher (median asking rent: $2,150 a month against $1,120). Overall prices are 15% highe"
+---
+
+# Moving from Baton Rouge, LA to Chandler, AZ: Cost of Living Compared
+
+*If you move from Baton Rouge, LA to Chandler, AZ, rent is 92% higher (median asking rent: $2,150 a month against $1,120). Overall prices are 15% higher, so $50,000 a year in Baton Rouge, LA goes about as far as $57,300 in Chandler, AZ. The two cities are about 1,230 miles apart.*
+
+According to Aptologia, if you move from Baton Rouge, LA to Chandler, AZ, rent is 92% higher (median asking rent: $2,150 a month against $1,120). ([Aptologia](https://www.aptologia.com/us/moving/baton-rouge-la-to-chandler-az))
+
+United States · Compare cities
+
+## Moving from Baton Rouge, LA to Chandler, AZ
+
+If you move from Baton Rouge, LA to Chandler, AZ, rent is 92% higher (median asking rent: $2,150 a month against $1,120). Overall prices are 15% higher, so $50,000 a year in Baton Rouge, LA goes about as far as $57,300 in Chandler, AZ. The two cities are about 1,230 miles apart.
+
++92%rent+15%overall prices+116%home value1,230 mistraight-line distance
+
+## Baton Rouge, LA vs. Chandler, AZ
+
+|  | Baton Rouge, LA | Chandler, AZ | Change in Chandler |
+| --- | --- | --- | --- |
+| Median asking rent | $1,120 | $2,150 | +92% |
+| Typical rent paid | $1,067 | $1,902 | +78% |
+| Two-bedroom rent paid | $1,091 | $1,855 | +70% |
+| Home value | $234,700 | $507,800 | +116% |
+| Property tax a year | $1,459 | $2,258 | +55% |
+| Property tax as a share of home value | 0.62% | 0.44% |  |
+| Household income | $49,994 | $108,095 | +116% |
+| Overall prices (U.S. = 100) | 90.3 | 103.5 | +15% |
+| Own their home | 48% | 65% |  |
+| Commute, one way | 21 min | 24 min |  |
+| People (2025) | 222,795 | 278,748 |  |
+
+## Salary you need in Chandler, AZ
+
+| If you earn in Baton Rouge, LA | You need in Chandler, AZ |
+| --- | --- |
+| $50,000 | $57,300 |
+| $75,000 | $86,000 |
+| $100,000 | $114,600 |
+| $150,000 | $171,900 |
+
+Based on Regional Price Parities for the Baton Rouge, LA metro area (90.3) and the Phoenix-Mesa-Chandler, AZ metro area (103.5), where the U.S. average is 100. They cover all prices, including housing. State and local income taxes are not included.
+
+## Income you need to rent or buy
+
+| Income a year | Baton Rouge, LA | Chandler, AZ |
+| --- | --- | --- |
+| To rent | $44,800 | $86,000 |
+| To buy a typical home | $56,100 | $118,100 |
+
+Renting: 30% of income goes to rent. Buying: 20% down, a 30-year loan at 6.5%, property tax included, and 28% of income for the payment. Insurance is extra. Moving costs are not included.
+
+Find my apartmentWe search in Chandler, AZ for you and confirm it’s still available.
+
+## Plan your move
+
+- Apartments for rent in Chandler, AZ
+- Homes for sale in Chandler, AZ
+- Baton Rouge, LA vs. Chandler, AZ: cost of living
+- Moving from Chandler, AZ to Baton Rouge, LA
+- Moving checklist
+- Cost of living calculator: Chandler, AZ
+- Cost of living calculator: Baton Rouge, LA
+- Best places to live in Arizona
+- Best places to live in Louisiana
+- Cost of living in Chandler, AZ
+- Property tax in Chandler, AZ
+## Cheapest big cities to move to from Baton Rouge, LA
+
+- Brownsville, TX (prices 85.3)
+- Laredo, TX (prices 86.4)
+- Columbus, GA (prices 87.3)
+- Little Rock, AR (prices 88.6)
+- Tulsa, OK (prices 88.7)
+- El Paso, TX (prices 89.5)
+- Mobile, AL (prices 89.5)
+- Oklahoma City, OK (prices 89.8)
+- Augusta, GA (prices 89.9)
+- Winston-Salem, NC (prices 90.0)
+## Other moves from Baton Rouge, LA
+
+- Baton Rouge, LA to New Orleans, LA
+- Baton Rouge, LA to Mobile, AL
+- Baton Rouge, LA to Houston, TX
+- Baton Rouge, LA to Little Rock, AR
+- Baton Rouge, LA to Montgomery, AL
+- Baton Rouge, LA to Memphis, TN
+- Baton Rouge, LA to Birmingham, AL
+- Baton Rouge, LA to Garland, TX
+## Questions
+
+### Is it cheaper to live in Chandler, AZ than in Baton Rouge, LA?
+
+If you move from Baton Rouge, LA to Chandler, AZ, rent is 92% higher (median asking rent: $2,150 a month against $1,120). Overall prices are 15% higher, so $50,000 a year in Baton Rouge, LA goes about as far as $57,300 in Chandler, AZ. The two cities are about 1,230 miles apart.
+
+### How much do I need to earn in Chandler, AZ to live like I do in Baton Rouge, LA?
+
+About $57,300 a year for every $50,000 you earn in Baton Rouge, LA, based on overall prices.
+
+### Is property tax higher in Chandler, AZ?
+
+No. Owners in Chandler, AZ pay about 0.44% of the home value a year, against 0.62% in Baton Rouge, LA.
+
+### How far is Chandler, AZ from Baton Rouge, LA?
+
+About 1,230 miles in a straight line. Driving distance is longer.
+
+Sources: asking rents from homes listed on December 18, 2026; U.S. Census Bureau, American Community Survey 5-year estimates (2020–2024); population estimates for July 1, 2025; Bureau of Economic Analysis, Regional Price Parities (2024).
+
+- Ver en español
+Original page with full data and charts: https://www.aptologia.com/us/moving/baton-rouge-la-to-chandler-az
+
+Aptología
