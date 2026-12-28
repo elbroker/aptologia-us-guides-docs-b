@@ -1,0 +1,117 @@
+---
+title: "Moving from Idaho Falls, ID to Mobile, AL: Cost of Living Compared"
+description: "If you move from Idaho Falls, ID to Mobile, AL, rent is 11% lower (median asking rent: $1,240 a month against $1,399). Overall prices are 7% lower, so"
+---
+
+# Moving from Idaho Falls, ID to Mobile, AL: Cost of Living Compared
+
+*If you move from Idaho Falls, ID to Mobile, AL, rent is 11% lower (median asking rent: $1,240 a month against $1,399). Overall prices are 7% lower, so $73,000 a year in Idaho Falls, ID goes about as far as $67,800 in Mobile, AL. The two cities are about 1,580 miles apart.*
+
+According to Aptologia, if you move from Idaho Falls, ID to Mobile, AL, rent is 11% lower (median asking rent: $1,240 a month against $1,399). ([Aptologia](https://www.aptologia.com/us/moving/idaho-falls-id-to-mobile-al))
+
+United States · Compare cities
+
+## Moving from Idaho Falls, ID to Mobile, AL
+
+If you move from Idaho Falls, ID to Mobile, AL, rent is 11% lower (median asking rent: $1,240 a month against $1,399). Overall prices are 7% lower, so $73,000 a year in Idaho Falls, ID goes about as far as $67,800 in Mobile, AL. The two cities are about 1,580 miles apart.
+
+−11%rent−7%overall prices−42%home value1,580 mistraight-line distance
+
+## Idaho Falls, ID vs. Mobile, AL
+
+|  | Idaho Falls, ID | Mobile, AL | Change in Mobile |
+| --- | --- | --- | --- |
+| Median asking rent | $1,399 | $1,240 | −11% |
+| Typical rent paid | $1,075 | $1,068 | −1% |
+| Two-bedroom rent paid | $1,024 | $1,054 | +3% |
+| Home value | $335,500 | $193,300 | −42% |
+| Property tax a year | $1,956 | $968 | −51% |
+| Property tax as a share of home value | 0.58% | 0.50% |  |
+| Household income | $73,110 | $53,558 | −27% |
+| Overall prices (U.S. = 100) | 96.4 | 89.5 | −7% |
+| Own their home | 64% | 54% |  |
+| Commute, one way | 19 min | 23 min |  |
+| People (2025) | 71,785 | 200,824 |  |
+
+## Salary you need in Mobile, AL
+
+| If you earn in Idaho Falls, ID | You need in Mobile, AL |
+| --- | --- |
+| $50,000 | $46,400 |
+| $73,000 | $67,800 |
+| $75,000 | $69,600 |
+| $100,000 | $92,800 |
+| $150,000 | $139,300 |
+
+Based on Regional Price Parities for the Idaho Falls, ID metro area (96.4) and the Mobile, AL metro area (89.5), where the U.S. average is 100. They cover all prices, including housing. State and local income taxes are not included.
+
+## Income you need to rent or buy
+
+| Income a year | Idaho Falls, ID | Mobile, AL |
+| --- | --- | --- |
+| To rent | $56,000 | $49,600 |
+| To buy a typical home | $79,700 | $45,300 |
+
+Renting: 30% of income goes to rent. Buying: 20% down, a 30-year loan at 6.5%, property tax included, and 28% of income for the payment. Insurance is extra. Moving costs are not included.
+
+Find my apartmentWe search in Mobile, AL for you and confirm it’s still available.
+
+## Plan your move
+
+- Apartments for rent in Mobile, AL
+- Homes for sale in Mobile, AL
+- Idaho Falls, ID vs. Mobile, AL: cost of living
+- Moving from Mobile, AL to Idaho Falls, ID
+- Moving checklist
+- Cost of living calculator: Mobile, AL
+- Cost of living calculator: Idaho Falls, ID
+- Best places to live in Alabama
+- Best places to live in Idaho
+- Cost of living in Mobile, AL
+- Property tax in Mobile, AL
+## Cheapest big cities to move to from Idaho Falls, ID
+
+- Brownsville, TX (prices 85.3)
+- Laredo, TX (prices 86.4)
+- Columbus, GA (prices 87.3)
+- Little Rock, AR (prices 88.6)
+- Tulsa, OK (prices 88.7)
+- El Paso, TX (prices 89.5)
+- Oklahoma City, OK (prices 89.8)
+- Augusta, GA (prices 89.9)
+- Winston-Salem, NC (prices 90.0)
+- Fayetteville, NC (prices 90.1)
+## Other moves from Idaho Falls, ID
+
+- Idaho Falls, ID to Pocatello, ID
+- Idaho Falls, ID to Salt Lake City, UT
+- Idaho Falls, ID to Boise, ID
+- Idaho Falls, ID to Spokane, WA
+- Idaho Falls, ID to Rapid City, SD
+- Idaho Falls, ID to Denver, CO
+- Idaho Falls, ID to Aurora, CO
+- Idaho Falls, ID to Reno, NV
+## Questions
+
+### Is it cheaper to live in Mobile, AL than in Idaho Falls, ID?
+
+If you move from Idaho Falls, ID to Mobile, AL, rent is 11% lower (median asking rent: $1,240 a month against $1,399). Overall prices are 7% lower, so $73,000 a year in Idaho Falls, ID goes about as far as $67,800 in Mobile, AL. The two cities are about 1,580 miles apart.
+
+### How much do I need to earn in Mobile, AL to live like I do in Idaho Falls, ID?
+
+About $67,800 a year for every $73,000 you earn in Idaho Falls, ID, based on overall prices.
+
+### Is property tax higher in Mobile, AL?
+
+No. Owners in Mobile, AL pay about 0.50% of the home value a year, against 0.58% in Idaho Falls, ID.
+
+### How far is Mobile, AL from Idaho Falls, ID?
+
+About 1,580 miles in a straight line. Driving distance is longer.
+
+Sources: asking rents from homes listed on December 18, 2026; U.S. Census Bureau, American Community Survey 5-year estimates (2020–2024); population estimates for July 1, 2025; Bureau of Economic Analysis, Regional Price Parities (2024).
+
+- Ver en español
+Original page with full data and charts: https://www.aptologia.com/us/moving/idaho-falls-id-to-mobile-al
+
+Aptología

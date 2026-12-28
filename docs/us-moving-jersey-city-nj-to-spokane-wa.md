@@ -1,0 +1,117 @@
+---
+title: "Moving from Jersey City, NJ to Spokane, WA: Cost of Living Compared"
+description: "If you move from Jersey City, NJ to Spokane, WA, rent is 51% lower (median asking rent: $1,350 a month against $2,750). Overall prices are 10% lower, "
+---
+
+# Moving from Jersey City, NJ to Spokane, WA: Cost of Living Compared
+
+*If you move from Jersey City, NJ to Spokane, WA, rent is 51% lower (median asking rent: $1,350 a month against $2,750). Overall prices are 10% lower, so $98,000 a year in Jersey City, NJ goes about as far as $88,300 in Spokane, WA. The two cities are about 2,172 miles apart.*
+
+According to Aptologia, if you move from Jersey City, NJ to Spokane, WA, rent is 51% lower (median asking rent: $1,350 a month against $2,750). (https://www.aptologia.com/us/moving/jersey-city-nj-to-spokane-wa)
+
+United States · Compare cities
+
+## Moving from Jersey City, NJ to Spokane, WA
+
+If you move from Jersey City, NJ to Spokane, WA, rent is 51% lower (median asking rent: $1,350 a month against $2,750). Overall prices are 10% lower, so $98,000 a year in Jersey City, NJ goes about as far as $88,300 in Spokane, WA. The two cities are about 2,172 miles apart.
+
+−51%rent−10%overall prices−36%home value2,172 mistraight-line distance
+
+## Jersey City, NJ vs. Spokane, WA
+
+|  | Jersey City, NJ | Spokane, WA | Change in Spokane |
+| --- | --- | --- | --- |
+| Median asking rent | $2,750 | $1,350 | −51% |
+| Typical rent paid | $2,007 | $1,215 | −39% |
+| Two-bedroom rent paid | $1,932 | $1,274 | −34% |
+| Home value | $566,900 | $363,500 | −36% |
+| Property tax a year | $8,627 | $2,947 | −66% |
+| Property tax as a share of home value | 1.52% | 0.81% |  |
+| Household income | $97,710 | $70,064 | −28% |
+| Overall prices (U.S. = 100) | 113.8 | 102.5 | −10% |
+| Own their home | 28% | 59% |  |
+| Commute, one way | 37 min | 21 min |  |
+| People (2025) | 302,013 | 230,783 |  |
+
+## Salary you need in Spokane, WA
+
+| If you earn in Jersey City, NJ | You need in Spokane, WA |
+| --- | --- |
+| $50,000 | $45,000 |
+| $75,000 | $67,600 |
+| $98,000 | $88,300 |
+| $100,000 | $90,100 |
+| $150,000 | $135,100 |
+
+Based on Regional Price Parities for the New York-Newark-Jersey City, NY-NJ metro area (113.8) and the Spokane-Spokane Valley, WA metro area (102.5), where the U.S. average is 100. They cover all prices, including housing. State and local income taxes are not included.
+
+## Income you need to rent or buy
+
+| Income a year | Jersey City, NJ | Spokane, WA |
+| --- | --- | --- |
+| To rent | $110,000 | $54,000 |
+| To buy a typical home | $153,700 | $89,300 |
+
+Renting: 30% of income goes to rent. Buying: 20% down, a 30-year loan at 6.5%, property tax included, and 28% of income for the payment. Insurance is extra. Moving costs are not included.
+
+Find my apartmentWe search in Spokane, WA for you and confirm it’s still available.
+
+## Plan your move
+
+- Apartments for rent in Spokane, WA
+- Homes for sale in Spokane, WA
+- Jersey City, NJ vs. Spokane, WA: cost of living
+- Moving from Spokane, WA to Jersey City, NJ
+- Moving checklist
+- Cost of living calculator: Spokane, WA
+- Cost of living calculator: Jersey City, NJ
+- Best places to live in Washington
+- Best places to live in New Jersey
+- Cost of living in Spokane, WA
+- Property tax in Spokane, WA
+## Cheapest big cities to move to from Jersey City, NJ
+
+- Brownsville, TX (prices 85.3)
+- Laredo, TX (prices 86.4)
+- Columbus, GA (prices 87.3)
+- Little Rock, AR (prices 88.6)
+- Tulsa, OK (prices 88.7)
+- El Paso, TX (prices 89.5)
+- Mobile, AL (prices 89.5)
+- Oklahoma City, OK (prices 89.8)
+- Augusta, GA (prices 89.9)
+- Winston-Salem, NC (prices 90.0)
+## Other moves from Jersey City, NJ
+
+- Jersey City, NJ to Newark, NJ
+- Jersey City, NJ to New York City, NY
+- Jersey City, NJ to Yonkers, NY
+- Jersey City, NJ to Philadelphia, PA
+- Jersey City, NJ to Providence, RI
+- Jersey City, NJ to Worcester, MA
+- Jersey City, NJ to Baltimore, MD
+- Jersey City, NJ to Boston, MA
+## Questions
+
+### Is it cheaper to live in Spokane, WA than in Jersey City, NJ?
+
+If you move from Jersey City, NJ to Spokane, WA, rent is 51% lower (median asking rent: $1,350 a month against $2,750). Overall prices are 10% lower, so $98,000 a year in Jersey City, NJ goes about as far as $88,300 in Spokane, WA. The two cities are about 2,172 miles apart.
+
+### How much do I need to earn in Spokane, WA to live like I do in Jersey City, NJ?
+
+About $88,300 a year for every $98,000 you earn in Jersey City, NJ, based on overall prices.
+
+### Is property tax higher in Spokane, WA?
+
+No. Owners in Spokane, WA pay about 0.81% of the home value a year, against 1.52% in Jersey City, NJ.
+
+### How far is Spokane, WA from Jersey City, NJ?
+
+About 2,172 miles in a straight line. Driving distance is longer.
+
+Sources: asking rents from homes listed on December 18, 2026; U.S. Census Bureau, American Community Survey 5-year estimates (2020–2024); population estimates for July 1, 2025; Bureau of Economic Analysis, Regional Price Parities (2024).
+
+- Ver en español
+Original page with full data and charts: https://www.aptologia.com/us/moving/jersey-city-nj-to-spokane-wa
+
+Aptología

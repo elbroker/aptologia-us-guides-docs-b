@@ -1,0 +1,117 @@
+---
+title: "Moving from Indianapolis, IN to Denver, CO: Cost of Living Compared"
+description: "If you move from Indianapolis, IN to Denver, CO, rent is 32% higher (median asking rent: $1,717 a month against $1,300). Overall prices are 11% higher"
+---
+
+# Moving from Indianapolis, IN to Denver, CO: Cost of Living Compared
+
+*If you move from Indianapolis, IN to Denver, CO, rent is 32% higher (median asking rent: $1,717 a month against $1,300). Overall prices are 11% higher, so $66,000 a year in Indianapolis, IN goes about as far as $73,400 in Denver, CO. The two cities are about 993 miles apart.*
+
+According to Aptologia, if you move from Indianapolis, IN to Denver, CO, rent is 32% higher (median asking rent: $1,717 a month against $1,300). (https://www.aptologia.com/us/moving/indianapolis-in-to-denver-co)
+
+United States · Compare cities
+
+## Moving from Indianapolis, IN to Denver, CO
+
+If you move from Indianapolis, IN to Denver, CO, rent is 32% higher (median asking rent: $1,717 a month against $1,300). Overall prices are 11% higher, so $66,000 a year in Indianapolis, IN goes about as far as $73,400 in Denver, CO. The two cities are about 993 miles apart.
+
++32%rent+11%overall prices+174%home value993 mistraight-line distance
+
+## Indianapolis, IN vs. Denver, CO
+
+|  | Indianapolis, IN | Denver, CO | Change in Denver |
+| --- | --- | --- | --- |
+| Median asking rent | $1,300 | $1,717 | +32% |
+| Typical rent paid | $1,156 | $1,831 | +58% |
+| Two-bedroom rent paid | $1,189 | $2,006 | +69% |
+| Home value | $224,800 | $616,000 | +174% |
+| Property tax a year | $2,037 | $2,751 | +35% |
+| Property tax as a share of home value | 0.91% | 0.45% |  |
+| Household income | $66,219 | $94,718 | +43% |
+| Overall prices (U.S. = 100) | 94.6 | 105.2 | +11% |
+| Own their home | 56% | 49% |  |
+| Commute, one way | 25 min | 25 min |  |
+| People (2025) | 901,116 | 740,613 |  |
+
+## Salary you need in Denver, CO
+
+| If you earn in Indianapolis, IN | You need in Denver, CO |
+| --- | --- |
+| $50,000 | $55,600 |
+| $66,000 | $73,400 |
+| $75,000 | $83,400 |
+| $100,000 | $111,200 |
+| $150,000 | $166,800 |
+
+Based on Regional Price Parities for the Indianapolis-Carmel-Greenwood, IN metro area (94.6) and the Denver-Aurora-Centennial, CO metro area (105.2), where the U.S. average is 100. They cover all prices, including housing. State and local income taxes are not included.
+
+## Income you need to rent or buy
+
+| Income a year | Indianapolis, IN | Denver, CO |
+| --- | --- | --- |
+| To rent | $52,000 | $68,700 |
+| To buy a typical home | $56,000 | $143,300 |
+
+Renting: 30% of income goes to rent. Buying: 20% down, a 30-year loan at 6.5%, property tax included, and 28% of income for the payment. Insurance is extra. Moving costs are not included.
+
+Find my apartmentWe search in Denver, CO for you and confirm it’s still available.
+
+## Plan your move
+
+- Apartments for rent in Denver, CO
+- Homes for sale in Denver, CO
+- Indianapolis, IN vs. Denver, CO: cost of living
+- Moving from Denver, CO to Indianapolis, IN
+- Moving checklist
+- Cost of living calculator: Denver, CO
+- Cost of living calculator: Indianapolis, IN
+- Best places to live in Colorado
+- Best places to live in Indiana
+- Cost of living in Denver, CO
+- Property tax in Denver, CO
+## Cheapest big cities to move to from Indianapolis, IN
+
+- Brownsville, TX (prices 85.3)
+- Laredo, TX (prices 86.4)
+- Columbus, GA (prices 87.3)
+- Little Rock, AR (prices 88.6)
+- Tulsa, OK (prices 88.7)
+- El Paso, TX (prices 89.5)
+- Mobile, AL (prices 89.5)
+- Oklahoma City, OK (prices 89.8)
+- Augusta, GA (prices 89.9)
+- Winston-Salem, NC (prices 90.0)
+## Other moves from Indianapolis, IN
+
+- Indianapolis, IN to Cincinnati, OH
+- Indianapolis, IN to Fort Wayne, IN
+- Indianapolis, IN to Louisville, KY
+- Indianapolis, IN to Lexington, KY
+- Indianapolis, IN to Chicago, IL
+- Indianapolis, IN to Columbus, OH
+- Indianapolis, IN to Aurora, IL
+- Indianapolis, IN to Toledo, OH
+## Questions
+
+### Is it cheaper to live in Denver, CO than in Indianapolis, IN?
+
+If you move from Indianapolis, IN to Denver, CO, rent is 32% higher (median asking rent: $1,717 a month against $1,300). Overall prices are 11% higher, so $66,000 a year in Indianapolis, IN goes about as far as $73,400 in Denver, CO. The two cities are about 993 miles apart.
+
+### How much do I need to earn in Denver, CO to live like I do in Indianapolis, IN?
+
+About $73,400 a year for every $66,000 you earn in Indianapolis, IN, based on overall prices.
+
+### Is property tax higher in Denver, CO?
+
+No. Owners in Denver, CO pay about 0.45% of the home value a year, against 0.91% in Indianapolis, IN.
+
+### How far is Denver, CO from Indianapolis, IN?
+
+About 993 miles in a straight line. Driving distance is longer.
+
+Sources: asking rents from homes listed on December 18, 2026; U.S. Census Bureau, American Community Survey 5-year estimates (2020–2024); population estimates for July 1, 2025; Bureau of Economic Analysis, Regional Price Parities (2024).
+
+- Ver en español
+Original page with full data and charts: https://www.aptologia.com/us/moving/indianapolis-in-to-denver-co
+
+Aptología
