@@ -1,0 +1,117 @@
+---
+title: "Moving from Albuquerque, NM to Baton Rouge, LA: Cost of Living Compared"
+description: "If you move from Albuquerque, NM to Baton Rouge, LA, rent is 11% lower (median asking rent: $1,120 a month against $1,262). Overall prices are 7% lowe"
+---
+
+# Moving from Albuquerque, NM to Baton Rouge, LA: Cost of Living Compared
+
+*If you move from Albuquerque, NM to Baton Rouge, LA, rent is 11% lower (median asking rent: $1,120 a month against $1,262). Overall prices are 7% lower, so $68,000 a year in Albuquerque, NM goes about as far as $63,300 in Baton Rouge, LA. The two cities are about 956 miles apart.*
+
+According to Aptologia, if you move from Albuquerque, NM to Baton Rouge, LA, rent is 11% lower (median asking rent: $1,120 a month against $1,262). ([Aptologia](https://www.aptologia.com/us/moving/albuquerque-nm-to-baton-rouge-la))
+
+United States · Compare cities
+
+## Moving from Albuquerque, NM to Baton Rouge, LA
+
+If you move from Albuquerque, NM to Baton Rouge, LA, rent is 11% lower (median asking rent: $1,120 a month against $1,262). Overall prices are 7% lower, so $68,000 a year in Albuquerque, NM goes about as far as $63,300 in Baton Rouge, LA. The two cities are about 956 miles apart.
+
+−11%rent−7%overall prices−19%home value956 mistraight-line distance
+
+## Albuquerque, NM vs. Baton Rouge, LA
+
+|  | Albuquerque, NM | Baton Rouge, LA | Change in Baton Rouge |
+| --- | --- | --- | --- |
+| Median asking rent | $1,262 | $1,120 | −11% |
+| Typical rent paid | $1,145 | $1,067 | −7% |
+| Two-bedroom rent paid | $1,211 | $1,091 | −10% |
+| Home value | $291,500 | $234,700 | −19% |
+| Property tax a year | $2,678 | $1,459 | −46% |
+| Property tax as a share of home value | 0.92% | 0.62% |  |
+| Household income | $68,317 | $49,994 | −27% |
+| Overall prices (U.S. = 100) | 97.0 | 90.3 | −7% |
+| Own their home | 62% | 48% |  |
+| Commute, one way | 22 min | 21 min |  |
+| People (2025) | 556,588 | 222,795 |  |
+
+## Salary you need in Baton Rouge, LA
+
+| If you earn in Albuquerque, NM | You need in Baton Rouge, LA |
+| --- | --- |
+| $50,000 | $46,500 |
+| $68,000 | $63,300 |
+| $75,000 | $69,800 |
+| $100,000 | $93,100 |
+| $150,000 | $139,600 |
+
+Based on Regional Price Parities for the Albuquerque, NM metro area (97.0) and the Baton Rouge, LA metro area (90.3), where the U.S. average is 100. They cover all prices, including housing. State and local income taxes are not included.
+
+## Income you need to rent or buy
+
+| Income a year | Albuquerque, NM | Baton Rouge, LA |
+| --- | --- | --- |
+| To rent | $50,500 | $44,800 |
+| To buy a typical home | $72,700 | $56,100 |
+
+Renting: 30% of income goes to rent. Buying: 20% down, a 30-year loan at 6.5%, property tax included, and 28% of income for the payment. Insurance is extra. Moving costs are not included.
+
+Find my apartmentWe search in Baton Rouge, LA for you and confirm it’s still available.
+
+## Plan your move
+
+- Apartments for rent in Baton Rouge, LA
+- Homes for sale in Baton Rouge, LA
+- Albuquerque, NM vs. Baton Rouge, LA: cost of living
+- Moving from Baton Rouge, LA to Albuquerque, NM
+- Moving checklist
+- Cost of living calculator: Baton Rouge, LA
+- Cost of living calculator: Albuquerque, NM
+- Best places to live in Louisiana
+- Best places to live in New Mexico
+- Cost of living in Baton Rouge, LA
+- Property tax in Baton Rouge, LA
+## Cheapest big cities to move to from Albuquerque, NM
+
+- Brownsville, TX (prices 85.3)
+- Laredo, TX (prices 86.4)
+- Columbus, GA (prices 87.3)
+- Little Rock, AR (prices 88.6)
+- Tulsa, OK (prices 88.7)
+- El Paso, TX (prices 89.5)
+- Mobile, AL (prices 89.5)
+- Oklahoma City, OK (prices 89.8)
+- Augusta, GA (prices 89.9)
+- Winston-Salem, NC (prices 90.0)
+## Other moves from Albuquerque, NM
+
+- Albuquerque, NM to El Paso, TX
+- Albuquerque, NM to Amarillo, TX
+- Albuquerque, NM to Colorado Springs, CO
+- Albuquerque, NM to Lubbock, TX
+- Albuquerque, NM to Mesa, AZ
+- Albuquerque, NM to Scottsdale, AZ
+- Albuquerque, NM to Gilbert, AZ
+- Albuquerque, NM to Tucson, AZ
+## Questions
+
+### Is it cheaper to live in Baton Rouge, LA than in Albuquerque, NM?
+
+If you move from Albuquerque, NM to Baton Rouge, LA, rent is 11% lower (median asking rent: $1,120 a month against $1,262). Overall prices are 7% lower, so $68,000 a year in Albuquerque, NM goes about as far as $63,300 in Baton Rouge, LA. The two cities are about 956 miles apart.
+
+### How much do I need to earn in Baton Rouge, LA to live like I do in Albuquerque, NM?
+
+About $63,300 a year for every $68,000 you earn in Albuquerque, NM, based on overall prices.
+
+### Is property tax higher in Baton Rouge, LA?
+
+No. Owners in Baton Rouge, LA pay about 0.62% of the home value a year, against 0.92% in Albuquerque, NM.
+
+### How far is Baton Rouge, LA from Albuquerque, NM?
+
+About 956 miles in a straight line. Driving distance is longer.
+
+Sources: asking rents from homes listed on December 18, 2026; U.S. Census Bureau, American Community Survey 5-year estimates (2020–2024); population estimates for July 1, 2025; Bureau of Economic Analysis, Regional Price Parities (2024).
+
+- Ver en español
+Original page with full data and charts: https://www.aptologia.com/us/moving/albuquerque-nm-to-baton-rouge-la
+
+Aptología

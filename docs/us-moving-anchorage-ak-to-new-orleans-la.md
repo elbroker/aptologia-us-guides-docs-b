@@ -1,0 +1,117 @@
+---
+title: "Moving from Anchorage, AK to New Orleans, LA: Cost of Living Compared"
+description: "If you move from Anchorage, AK to New Orleans, LA, rent is 9% lower (median asking rent: $1,550 a month against $1,700). Overall prices are 14% lower,"
+---
+
+# Moving from Anchorage, AK to New Orleans, LA: Cost of Living Compared
+
+*If you move from Anchorage, AK to New Orleans, LA, rent is 9% lower (median asking rent: $1,550 a month against $1,700). Overall prices are 14% lower, so $103,000 a year in Anchorage, AK goes about as far as $89,100 in New Orleans, LA. The two cities are about 3,409 miles apart.*
+
+According to Aptologia, if you move from Anchorage, AK to New Orleans, LA, rent is 9% lower (median asking rent: $1,550 a month against $1,700). (https://www.aptologia.com/us/moving/anchorage-ak-to-new-orleans-la)
+
+United States · Compare cities
+
+## Moving from Anchorage, AK to New Orleans, LA
+
+If you move from Anchorage, AK to New Orleans, LA, rent is 9% lower (median asking rent: $1,550 a month against $1,700). Overall prices are 14% lower, so $103,000 a year in Anchorage, AK goes about as far as $89,100 in New Orleans, LA. The two cities are about 3,409 miles apart.
+
+−9%rent−14%overall prices−20%home value3,409 mistraight-line distance
+
+## Anchorage, AK vs. New Orleans, LA
+
+|  | Anchorage, AK | New Orleans, LA | Change in New Orleans |
+| --- | --- | --- | --- |
+| Median asking rent | $1,700 | $1,550 | −9% |
+| Typical rent paid | $1,489 | $1,251 | −16% |
+| Two-bedroom rent paid | $1,476 | $1,322 | −10% |
+| Home value | $395,900 | $315,700 | −20% |
+| Property tax a year | $4,982 | $2,606 | −48% |
+| Property tax as a share of home value | 1.26% | 0.83% |  |
+| Household income | $103,284 | $56,631 | −45% |
+| Overall prices (U.S. = 100) | 106.5 | 92.1 | −14% |
+| Own their home | 64% | 51% |  |
+| Commute, one way | 19 min | 23 min |  |
+| People (2025) | 287,155 | 362,154 |  |
+
+## Salary you need in New Orleans, LA
+
+| If you earn in Anchorage, AK | You need in New Orleans, LA |
+| --- | --- |
+| $50,000 | $43,200 |
+| $75,000 | $64,900 |
+| $100,000 | $86,500 |
+| $103,000 | $89,100 |
+| $150,000 | $129,700 |
+
+Based on Regional Price Parities for the Anchorage, AK metro area (106.5) and the New Orleans-Metairie, LA metro area (92.1), where the U.S. average is 100. They cover all prices, including housing. State and local income taxes are not included.
+
+## Income you need to rent or buy
+
+| Income a year | Anchorage, AK | New Orleans, LA |
+| --- | --- | --- |
+| To rent | $68,000 | $62,000 |
+| To buy a typical home | $103,600 | $77,700 |
+
+Renting: 30% of income goes to rent. Buying: 20% down, a 30-year loan at 6.5%, property tax included, and 28% of income for the payment. Insurance is extra. Moving costs are not included.
+
+Find my apartmentWe search in New Orleans, LA for you and confirm it’s still available.
+
+## Plan your move
+
+- Apartments for rent in New Orleans, LA
+- Homes for sale in New Orleans, LA
+- Anchorage, AK vs. New Orleans, LA: cost of living
+- Moving from New Orleans, LA to Anchorage, AK
+- Moving checklist
+- Cost of living calculator: New Orleans, LA
+- Cost of living calculator: Anchorage, AK
+- Best places to live in Louisiana
+- Best places to live in Alaska
+- Cost of living in New Orleans, LA
+- Property tax in New Orleans, LA
+## Cheapest big cities to move to from Anchorage, AK
+
+- Brownsville, TX (prices 85.3)
+- Laredo, TX (prices 86.4)
+- Columbus, GA (prices 87.3)
+- Little Rock, AR (prices 88.6)
+- Tulsa, OK (prices 88.7)
+- El Paso, TX (prices 89.5)
+- Mobile, AL (prices 89.5)
+- Oklahoma City, OK (prices 89.8)
+- Augusta, GA (prices 89.9)
+- Winston-Salem, NC (prices 90.0)
+## Other moves from Anchorage, AK
+
+- Anchorage, AK to Seattle, WA
+- Anchorage, AK to Tacoma, WA
+- Anchorage, AK to Vancouver, WA
+- Anchorage, AK to Portland, OR
+- Anchorage, AK to Salem, OR
+- Anchorage, AK to Spokane, WA
+- Anchorage, AK to Eugene, OR
+- Anchorage, AK to Boise, ID
+## Questions
+
+### Is it cheaper to live in New Orleans, LA than in Anchorage, AK?
+
+If you move from Anchorage, AK to New Orleans, LA, rent is 9% lower (median asking rent: $1,550 a month against $1,700). Overall prices are 14% lower, so $103,000 a year in Anchorage, AK goes about as far as $89,100 in New Orleans, LA. The two cities are about 3,409 miles apart.
+
+### How much do I need to earn in New Orleans, LA to live like I do in Anchorage, AK?
+
+About $89,100 a year for every $103,000 you earn in Anchorage, AK, based on overall prices.
+
+### Is property tax higher in New Orleans, LA?
+
+No. Owners in New Orleans, LA pay about 0.83% of the home value a year, against 1.26% in Anchorage, AK.
+
+### How far is New Orleans, LA from Anchorage, AK?
+
+About 3,409 miles in a straight line. Driving distance is longer.
+
+Sources: asking rents from homes listed on December 18, 2026; U.S. Census Bureau, American Community Survey 5-year estimates (2020–2024); population estimates for July 1, 2025; Bureau of Economic Analysis, Regional Price Parities (2024).
+
+- Ver en español
+Original page with full data and charts: https://www.aptologia.com/us/moving/anchorage-ak-to-new-orleans-la
+
+Aptología
