@@ -1,0 +1,77 @@
+---
+title: "Hiawatha, IA Housing Report: Prices, Rent and Income"
+description: "In Hiawatha, IA the typical home is worth $216,900, the median rent is $855 a month and the median household earns $66,270 a year. 67% of households o"
+---
+
+# Hiawatha, IA Housing Report: Prices, Rent and Income
+
+*In Hiawatha, IA the typical home is worth $216,900, the median rent is $855 a month and the median household earns $66,270 a year. 67% of households own their home.*
+
+According to Aptologia, in Hiawatha, IA the typical home is worth $216,900, the median rent is $855 a month and the median household earns $66,270 a year. ([Aptologia](https://www.aptologia.com/us/housing-report/hiawatha-ia))
+
+## Hiawatha, IA housing report
+
+In Hiawatha, IA the typical home is worth $216,900, the median rent is $855 a month and the median household earns $66,270 a year. 67% of households own their home.
+
+| Median | Hiawatha | Iowa | U.S. |
+| --- | --- | --- | --- |
+| Home value | $216,900 | $208,000 | $332,700 |
+| Rent with utilities | $855 | $972 | $1,413 |
+| Rent, 1 bedroom | $691 | $770 | $1,235 |
+| Rent, 2 bedrooms | $860 | $989 | $1,407 |
+| Household income | $66,270 | $75,059 | $80,734 |
+| Property tax a year | $3,802 | $2,897 | $3,119 |
+| Own their home | 66.8% | 71.7% | 65.2% |
+| Population | 7,206 | 3,210,507 | 334,922,499 |
+
+## What the numbers say
+
+- Home values are higher than in 27% of the 6,663 U.S. places with 5,000 people or more; rent is higher than in 11%.
+- A year of median rent takes 15.5% of the median household income.
+- Buying the typical home with 20% down takes $43,380 in cash and about $64,107 of yearly income at a 7.21% rate.
+## Hiawatha compared
+
+| Place | Home value | Rent | Income |
+| --- | --- | --- | --- |
+| Hiawatha, IA | $216,900 | $855 | $66,270 |
+| Iowa | $208,000 | $972 | $75,059 |
+| United States | $332,700 | $1,413 | $80,734 |
+
+## Places near Hiawatha
+
+| Place | Home value | Rent | Income |
+| --- | --- | --- | --- |
+| Marion, IA | $241,700 | $961 | $86,743 |
+| Cedar Rapids, IA | $187,100 | $967 | $70,424 |
+| Anamosa, IA | $172,600 | $966 | $60,650 |
+| North Liberty, IA | $303,800 | $1,246 | $102,102 |
+| Tiffin, IA | $338,500 | $1,224 | $100,952 |
+| Coralville, IA | $298,500 | $1,057 | $69,144 |
+| Iowa City, IA | $285,900 | $1,094 | $58,546 |
+| Independence, IA | $165,300 | $820 | $73,806 |
+| Manchester, IA | $139,400 | $802 | $61,191 |
+| Oelwein, IA | $96,300 | $847 | $46,653 |
+| Waterloo, IA | $152,600 | $923 | $57,480 |
+| Cedar Falls, IA | $263,600 | $1,203 | $76,987 |
+
+## Related
+
+Income needed to buyIncome needed to rentHourly wage to rentDown paymentRent vs. buyPrice-to-income ratioCost of livingCheapest cities in IowaU.S. housing data
+
+## Frequently asked questions
+
+### How much is a house in Hiawatha, IA?
+
+The median home value is $216,900 (Census, 2020–2024).
+
+### How much is rent in Hiawatha, IA?
+
+The median rent is $855 a month, utilities included.
+
+## Sources
+
+- U.S. Census Bureau, American Community Survey, 5-year estimates 2020–2024: median home value, household income, gross rent (utilities included) and property tax.
+- Freddie Mac, Primary Mortgage Market Survey: 30-year fixed average of 7.21% on December 24, 2026.
+## How to cite this
+
+Aptologia (December 2026). Hiawatha, IA housing report. https://www.aptologia.com/us/housing-report/hiawatha-ia

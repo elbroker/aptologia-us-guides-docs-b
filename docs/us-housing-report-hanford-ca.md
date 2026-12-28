@@ -1,0 +1,79 @@
+---
+title: "Hanford, CA Housing Report: Prices, Rent and Income"
+description: "In Hanford, CA the typical home is worth $349,400, the median rent is $1,309 a month and the median household earns $76,461 a year. 62% of households "
+---
+
+# Hanford, CA Housing Report: Prices, Rent and Income
+
+*In Hanford, CA the typical home is worth $349,400, the median rent is $1,309 a month and the median household earns $76,461 a year. 62% of households own their home.*
+
+According to Aptologia, in Hanford, CA the typical home is worth $349,400, the median rent is $1,309 a month and the median household earns $76,461 a year. ([Aptologia](https://www.aptologia.com/us/housing-report/hanford-ca))
+
+## Hanford, CA housing report
+
+In Hanford, CA the typical home is worth $349,400, the median rent is $1,309 a month and the median household earns $76,461 a year. 62% of households own their home.
+
+| Median | Hanford | California | U.S. |
+| --- | --- | --- | --- |
+| Home value | $349,400 | $734,700 | $332,700 |
+| Rent with utilities | $1,309 | $2,036 | $1,413 |
+| Rent, 1 bedroom | $916 | $1,780 | $1,235 |
+| Rent, 2 bedrooms | $1,171 | $2,103 | $1,407 |
+| Household income | $76,461 | $99,122 | $80,734 |
+| Property tax a year | $2,736 | $5,124 | $3,119 |
+| Own their home | 62.1% | 55.9% | 65.2% |
+| Population | 59,754 | 39,287,377 | 334,922,499 |
+
+## What the numbers say
+
+- Home values are higher than in 55% of the 6,663 U.S. places with 5,000 people or more; rent is higher than in 46%.
+- A year of median rent takes 20.5% of the median household income.
+- Buying the typical home with 20% down takes $69,880 in cash and about $91,167 of yearly income at a 7.21% rate.
+- Home prices in the metro area rose 37% between 2021 and Q3 2026, by the federal index.
+## Hanford compared
+
+| Place | Home value | Rent | Income |
+| --- | --- | --- | --- |
+| Hanford, CA | $349,400 | $1,309 | $76,461 |
+| California | $734,700 | $2,036 | $99,122 |
+| United States | $332,700 | $1,413 | $80,734 |
+
+## Places near Hanford
+
+| Place | Home value | Rent | Income |
+| --- | --- | --- | --- |
+| Lemoore, CA | $328,300 | $1,555 | $83,724 |
+| Goshen, CA | $289,300 | $1,231 | $73,125 |
+| Kingsburg, CA | $373,800 | $1,277 | $76,913 |
+| Selma, CA | $315,300 | $1,232 | $60,241 |
+| Corcoran, CA | $236,100 | $1,160 | $59,905 |
+| Visalia, CA | $371,500 | $1,490 | $81,989 |
+| Tulare, CA | $329,800 | $1,435 | $72,410 |
+| Fowler, CA | $379,800 | $1,218 | $66,983 |
+| Parlier, CA | $256,400 | $1,105 | $52,357 |
+| Dinuba, CA | $275,000 | $1,209 | $59,484 |
+| Reedley, CA | $334,800 | $1,288 | $63,307 |
+| Farmersville, CA | $248,500 | $1,114 | $60,804 |
+
+## Related
+
+Income needed to buyIncome needed to rentHourly wage to rentDown paymentRent vs. buyPrice-to-income ratioCost of livingHome appreciationCheapest cities in CaliforniaU.S. housing data
+
+## Frequently asked questions
+
+### How much is a house in Hanford, CA?
+
+The median home value is $349,400 (Census, 2020–2024).
+
+### How much is rent in Hanford, CA?
+
+The median rent is $1,309 a month, utilities included.
+
+## Sources
+
+- U.S. Census Bureau, American Community Survey, 5-year estimates 2020–2024: median home value, household income, gross rent (utilities included) and property tax.
+- Freddie Mac, Primary Mortgage Market Survey: 30-year fixed average of 7.21% on December 24, 2026.
+- Federal Housing Finance Agency (FHFA), House Price Index, all transactions, through Q3 2026.
+## How to cite this
+
+Aptologia (December 2026). Hanford, CA housing report. https://www.aptologia.com/us/housing-report/hanford-ca

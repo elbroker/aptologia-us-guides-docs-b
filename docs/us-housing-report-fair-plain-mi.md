@@ -1,0 +1,77 @@
+---
+title: "Fair Plain, MI Housing Report: Prices, Rent and Income"
+description: "In Fair Plain, MI the typical home is worth $169,400, the median rent is $1,019 a month and the median household earns $52,817 a year. 70% of househol"
+---
+
+# Fair Plain, MI Housing Report: Prices, Rent and Income
+
+*In Fair Plain, MI the typical home is worth $169,400, the median rent is $1,019 a month and the median household earns $52,817 a year. 70% of households own their home.*
+
+According to Aptologia, in Fair Plain, MI the typical home is worth $169,400, the median rent is $1,019 a month and the median household earns $52,817 a year. ([Aptologia](https://www.aptologia.com/us/housing-report/fair-plain-mi))
+
+## Fair Plain, MI housing report
+
+In Fair Plain, MI the typical home is worth $169,400, the median rent is $1,019 a month and the median household earns $52,817 a year. 70% of households own their home.
+
+| Median | Fair Plain | Michigan | U.S. |
+| --- | --- | --- | --- |
+| Home value | $169,400 | $231,600 | $332,700 |
+| Rent with utilities | $1,019 | $1,129 | $1,413 |
+| Rent, 1 bedroom | $885 | $923 | $1,235 |
+| Rent, 2 bedrooms | $1,029 | $1,162 | $1,407 |
+| Household income | $52,817 | $72,875 | $80,734 |
+| Property tax a year | $1,872 | $2,904 | $3,119 |
+| Own their home | 69.8% | 73.2% | 65.2% |
+| Population | 7,330 | 10,077,761 | 334,922,499 |
+
+## What the numbers say
+
+- Home values are higher than in 16% of the 6,663 U.S. places with 5,000 people or more; rent is higher than in 24%.
+- A year of median rent takes 23.2% of the median household income.
+- Buying the typical home with 20% down takes $33,880 in cash and about $46,149 of yearly income at a 7.21% rate.
+## Fair Plain compared
+
+| Place | Home value | Rent | Income |
+| --- | --- | --- | --- |
+| Fair Plain, MI | $169,400 | $1,019 | $52,817 |
+| Michigan | $231,600 | $1,129 | $72,875 |
+| United States | $332,700 | $1,413 | $80,734 |
+
+## Places near Fair Plain
+
+| Place | Home value | Rent | Income |
+| --- | --- | --- | --- |
+| Benton Harbor, MI | $76,500 | $851 | $31,117 |
+| St. Joseph, MI | $299,000 | $1,081 | $84,057 |
+| Dowagiac, MI | $130,800 | $840 | $48,166 |
+| Niles, MI | $135,100 | $855 | $51,376 |
+| Granger, IN | $331,100 | $1,656 | $123,318 |
+| South Bend, IN | $140,400 | $1,033 | $55,786 |
+| Mishawaka, IN | $155,500 | $1,070 | $54,291 |
+| Michigan City, IN | $143,100 | $967 | $53,089 |
+| La Porte, IN | $157,500 | $948 | $59,307 |
+| Elkhart, IN | $139,500 | $998 | $51,028 |
+| Dunlap, IN | $222,200 | $1,271 | $87,039 |
+| Three Rivers, MI | $134,900 | $839 | $49,503 |
+
+## Related
+
+Income needed to buyIncome needed to rentHourly wage to rentDown paymentRent vs. buyPrice-to-income ratioCost of livingCheapest cities in MichiganU.S. housing data
+
+## Frequently asked questions
+
+### How much is a house in Fair Plain, MI?
+
+The median home value is $169,400 (Census, 2020–2024).
+
+### How much is rent in Fair Plain, MI?
+
+The median rent is $1,019 a month, utilities included.
+
+## Sources
+
+- U.S. Census Bureau, American Community Survey, 5-year estimates 2020–2024: median home value, household income, gross rent (utilities included) and property tax.
+- Freddie Mac, Primary Mortgage Market Survey: 30-year fixed average of 7.21% on December 24, 2026.
+## How to cite this
+
+Aptologia (December 2026). Fair Plain, MI housing report. https://www.aptologia.com/us/housing-report/fair-plain-mi
