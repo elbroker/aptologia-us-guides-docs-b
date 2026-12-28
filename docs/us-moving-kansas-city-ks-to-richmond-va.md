@@ -1,0 +1,117 @@
+---
+title: "Moving from Kansas City, KS to Richmond, VA: Cost of Living Compared"
+description: "If you move from Kansas City, KS to Richmond, VA, rent is 43% higher (median asking rent: $1,578 a month against $1,100). Overall prices are about the"
+---
+
+# Moving from Kansas City, KS to Richmond, VA: Cost of Living Compared
+
+*If you move from Kansas City, KS to Richmond, VA, rent is 43% higher (median asking rent: $1,578 a month against $1,100). Overall prices are about the same. The two cities are about 941 miles apart.*
+
+According to Aptologia, if you move from Kansas City, KS to Richmond, VA, rent is 43% higher (median asking rent: $1,578 a month against $1,100). (https://www.aptologia.com/us/moving/kansas-city-ks-to-richmond-va)
+
+United States · Compare cities
+
+## Moving from Kansas City, KS to Richmond, VA
+
+If you move from Kansas City, KS to Richmond, VA, rent is 43% higher (median asking rent: $1,578 a month against $1,100). Overall prices are about the same. The two cities are about 941 miles apart.
+
++43%rent+2%overall prices+111%home value941 mistraight-line distance
+
+## Kansas City, KS vs. Richmond, VA
+
+|  | Kansas City, KS | Richmond, VA | Change in Richmond |
+| --- | --- | --- | --- |
+| Median asking rent | $1,100 | $1,578 | +43% |
+| Typical rent paid | $1,123 | $1,372 | +22% |
+| Two-bedroom rent paid | $1,122 | $1,445 | +29% |
+| Home value | $167,400 | $353,000 | +111% |
+| Property tax a year | $2,405 | $3,150 | +31% |
+| Property tax as a share of home value | 1.44% | 0.89% |  |
+| Household income | $62,401 | $64,587 | +4% |
+| Overall prices (U.S. = 100) | 94.2 | 95.7 | +2% |
+| Own their home | 61% | 44% |  |
+| Commute, one way | 22 min | 22 min |  |
+| People (2025) | 157,805 | 237,257 |  |
+
+## Salary you need in Richmond, VA
+
+| If you earn in Kansas City, KS | You need in Richmond, VA |
+| --- | --- |
+| $50,000 | $50,800 |
+| $62,000 | $63,000 |
+| $75,000 | $76,200 |
+| $100,000 | $101,600 |
+| $150,000 | $152,400 |
+
+Based on Regional Price Parities for the Kansas City, MO-KS metro area (94.2) and the Richmond, VA metro area (95.7), where the U.S. average is 100. They cover all prices, including housing. State and local income taxes are not included.
+
+## Income you need to rent or buy
+
+| Income a year | Kansas City, KS | Richmond, VA |
+| --- | --- | --- |
+| To rent | $44,000 | $63,100 |
+| To buy a typical home | $44,900 | $87,700 |
+
+Renting: 30% of income goes to rent. Buying: 20% down, a 30-year loan at 6.5%, property tax included, and 28% of income for the payment. Insurance is extra. Moving costs are not included.
+
+Find my apartmentWe search in Richmond, VA for you and confirm it’s still available.
+
+## Plan your move
+
+- Apartments for rent in Richmond, VA
+- Homes for sale in Richmond, VA
+- Kansas City, KS vs. Richmond, VA: cost of living
+- Moving from Richmond, VA to Kansas City, KS
+- Moving checklist
+- Cost of living calculator: Richmond, VA
+- Cost of living calculator: Kansas City, KS
+- Best places to live in Virginia
+- Best places to live in Kansas
+- Cost of living in Richmond, VA
+- Property tax in Richmond, VA
+## Cheapest big cities to move to from Kansas City, KS
+
+- Brownsville, TX (prices 85.3)
+- Laredo, TX (prices 86.4)
+- Columbus, GA (prices 87.3)
+- Little Rock, AR (prices 88.6)
+- Tulsa, OK (prices 88.7)
+- El Paso, TX (prices 89.5)
+- Mobile, AL (prices 89.5)
+- Oklahoma City, OK (prices 89.8)
+- Augusta, GA (prices 89.9)
+- Winston-Salem, NC (prices 90.0)
+## Other moves from Kansas City, KS
+
+- Kansas City, KS to Kansas City, MO
+- Kansas City, KS to Overland Park, KS
+- Kansas City, KS to Lincoln, NE
+- Kansas City, KS to Omaha, NE
+- Kansas City, KS to Wichita, KS
+- Kansas City, KS to Des Moines, IA
+- Kansas City, KS to Tulsa, OK
+- Kansas City, KS to St. Louis, MO
+## Questions
+
+### Is it cheaper to live in Richmond, VA than in Kansas City, KS?
+
+If you move from Kansas City, KS to Richmond, VA, rent is 43% higher (median asking rent: $1,578 a month against $1,100). Overall prices are about the same. The two cities are about 941 miles apart.
+
+### How much do I need to earn in Richmond, VA to live like I do in Kansas City, KS?
+
+About $63,000 a year for every $62,000 you earn in Kansas City, KS, based on overall prices.
+
+### Is property tax higher in Richmond, VA?
+
+No. Owners in Richmond, VA pay about 0.89% of the home value a year, against 1.44% in Kansas City, KS.
+
+### How far is Richmond, VA from Kansas City, KS?
+
+About 941 miles in a straight line. Driving distance is longer.
+
+Sources: asking rents from homes listed on December 18, 2026; U.S. Census Bureau, American Community Survey 5-year estimates (2020–2024); population estimates for July 1, 2025; Bureau of Economic Analysis, Regional Price Parities (2024).
+
+- Ver en español
+Original page with full data and charts: https://www.aptologia.com/us/moving/kansas-city-ks-to-richmond-va
+
+Aptología
