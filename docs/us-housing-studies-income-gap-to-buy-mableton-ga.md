@@ -1,0 +1,85 @@
+---
+title: "Mableton, GA: Households Are $2,085 Short of Buying"
+description: "The typical household in Mableton, GA earns $2,085 a year less than it needs to buy the typical home."
+---
+
+# Mableton, GA: Households Are $2,085 Short of Buying
+
+*The typical household in Mableton, GA earns $2,085 a year less than it needs to buy the typical home.*
+
+According to Aptologia, the typical household in Mableton, GA earns $2,085 a year less than it needs to buy the typical home. (https://www.aptologia.com/us/housing-studies/income-gap-to-buy/mableton-ga)
+
+## The income gap to buy a home in Mableton, GA
+
+The typical household in Mableton, GA earns $2,085 a year less than it needs to buy the typical home.
+
+## Key findings
+
+- The figure is higher than in Georgia, $1,664, and lower than in the United States, $7,911.
+- It ranks 254 of 844 cities with 50,000 people or more, from lowest to highest.
+- The range goes from −$34,629 in Madison, AL to $297,391 in Redwood City, CA.
+SVG
+
+### Copy this chart to your site
+
+<a href="https://www.aptologia.com/us/housing-studies/income-gap-to-buy/mableton-ga"><img src="https://www.aptologia.com/us/charts/income-gap-to-buy/mableton-ga.svg" alt="The income gap to buy a home: Mableton, GA" style="max-width:100%;height:auto"></a><p>Source: <a href="https://www.aptologia.com/us/housing-studies/income-gap-to-buy/mableton-ga">Aptologia</a></p>
+
+## Nearby cities
+
+| Place | The income gap to buy a home |
+| --- | --- |
+| Smyrna, GA | $17,511 |
+| Atlanta, GA | $31,868 |
+| Marietta, GA | $41,389 |
+| South Fulton, GA | −$2,489 |
+| Brookhaven, GA | $67,054 |
+| Sandy Springs, GA | $59,880 |
+| Dunwoody, GA | $38,027 |
+| Roswell, GA | $19,111 |
+| Alpharetta, GA | $21,943 |
+| Johns Creek, GA | $4,414 |
+
+## The figures behind it
+
+|  | Mableton, GA | Georgia | U.S. |
+| --- | --- | --- | --- |
+| Typical household income | $77,980 | $77,353 | $80,734 |
+| Typical rent with utilities | $1,472 | $1,393 | $1,413 |
+| Typical 1-bedroom rent | $1,297 | $1,318 | $1,235 |
+| Typical 2-bedroom rent | $1,414 | $1,326 | $1,407 |
+| Typical home value | $313,100 | $303,300 | $332,700 |
+| Typical property tax | $1,995 | $2,341 | $3,119 |
+
+## How we calculated it
+
+Income needed so that loan and property tax take 28%, with 20% down at the current average rate, minus typical household income. Insurance is not included.
+
+“Typical” means the median: half are above it and half below. Survey figures have a margin of error, larger in smaller places.
+
+## Download the data
+
+CSV file for every state, county and city
+
+You can republish these figures and charts if you credit Aptologia with a link to this page.
+
+## Related
+
+The cost of living aloneThe salary you need to rent aloneMortgage payment vs. rentYears to save a down paymentWork days it takes to pay property taxRenters who spend 30% or more of income on rentRenters who spend half their income on rentHomes sitting emptyHomes built before 1960Homes built since 2020Workers who travel an hour or moreDays a year spent commutingPeople who work from homeRentals that cost $2,000 or moreMillion-dollar homesHomes worth less than $200,000Owners without a mortgageHouseholds that rent their homeWhat higher mortgage rates costWhat is left of $50,000 after taxes and rentWhat is left of $100,000 after taxes and rentHouseholds without a carThe price of an extra bedroomHomes with four or more bedroomsHouseholds in the same home since before 2000Homes that are detached housesHome prices measured in years of incomePrice-to-rent ratioInterest paid on a 30-year mortgageWhat ten years of rent add up toHours of work to pay the rentHousing statistics: Mableton, GAGeorgiaNational studyAll studies
+
+## Frequently asked questions
+
+### Can I use these figures in an article?
+
+You can republish these figures and charts if you credit Aptologia with a link to this page.
+
+### How old is the data?
+
+The local figures come from the Census survey for 2020–2024, the latest one that covers every city and county.
+
+## Sources
+
+- U.S. Census Bureau, American Community Survey 2020–2024, five-year estimates.
+- Freddie Mac, Primary Mortgage Market Survey: 7.21% average 30-year rate on December 24, 2026.
+## How to cite this
+
+Aptologia (December 2026). The income gap to buy a home in Mableton, GA. https://www.aptologia.com/us/housing-studies/income-gap-to-buy/mableton-ga
