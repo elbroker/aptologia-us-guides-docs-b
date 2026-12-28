@@ -1,0 +1,84 @@
+---
+title: "Dublin, CA: 12.3 Years to Save a Down Payment"
+description: "A typical household in Dublin, CA that saves 10% of its income needs 12.3 years to put 20% down on the typical home."
+---
+
+# Dublin, CA: 12.3 Years to Save a Down Payment
+
+*A typical household in Dublin, CA that saves 10% of its income needs 12.3 years to put 20% down on the typical home.*
+
+According to Aptologia, A typical household in Dublin, CA that saves 10% of its income needs 12.3 years to put 20% down on the typical home. (https://www.aptologia.com/us/housing-studies/years-to-save-for-a-house/dublin-ca)
+
+## Years to save a down payment in Dublin, CA
+
+A typical household in Dublin, CA that saves 10% of its income needs 12.3 years to put 20% down on the typical home.
+
+## Key findings
+
+- The figure is lower than in California, 14.8 years, and higher than in the United States, 8.2 years.
+- It ranks 204 of 873 cities with 50,000 people or more, from highest to lowest.
+- The range goes from 2.8 years in Flint, MI to 30.6 years in Santa Monica, CA.
+SVG
+
+### Copy this chart to your site
+
+<a href="https://www.aptologia.com/us/housing-studies/years-to-save-for-a-house/dublin-ca"><img src="https://www.aptologia.com/us/charts/years-to-save-for-a-house/dublin-ca.svg" alt="Years to save a down payment: Dublin, CA" style="max-width:100%;height:auto"></a><p>Source: <a href="https://www.aptologia.com/us/housing-studies/years-to-save-for-a-house/dublin-ca">Aptologia</a></p>
+
+## Nearby cities
+
+| Place | Years to save a down payment |
+| --- | --- |
+| Pleasanton, CA | 16.2 years |
+| San Ramon, CA | 15.4 years |
+| Livermore, CA | 13.8 years |
+| Castro Valley, CA | 15.5 years |
+| Union City, CA | 16.5 years |
+| Hayward, CA | 15.1 years |
+| San Leandro, CA | 16.6 years |
+| Walnut Creek, CA | 16.2 years |
+| Fremont, CA | 15.5 years |
+| Brentwood, CA | 11.7 years |
+
+## The figures behind it
+
+|  | Dublin, CA | California | U.S. |
+| --- | --- | --- | --- |
+| Typical household income | $214,385 | $99,122 | $80,734 |
+| Typical rent with utilities | $3,191 | $2,036 | $1,413 |
+| Typical 1-bedroom rent | $2,678 | $1,780 | $1,235 |
+| Typical 2-bedroom rent | $3,216 | $2,103 | $1,407 |
+| Typical home value | $1,317,100 | $734,700 | $332,700 |
+| Typical property tax | – | $5,124 | $3,119 |
+
+## How we calculated it
+
+20% of the typical home value, divided by 10% of typical household income before taxes.
+
+“Typical” means the median: half are above it and half below. Survey figures have a margin of error, larger in smaller places.
+
+## Download the data
+
+CSV file for every state, county and city
+
+You can republish these figures and charts if you credit Aptologia with a link to this page.
+
+## Related
+
+The cost of living aloneThe salary you need to rent aloneRenters who spend 30% or more of income on rentRenters who spend half their income on rentHomes sitting emptyHomes built before 1960Homes built since 2020Workers who travel an hour or moreDays a year spent commutingPeople who work from homeRentals that cost $2,000 or moreMillion-dollar homesHomes worth less than $200,000Owners without a mortgageHouseholds that rent their homeWhat higher mortgage rates costWhat is left of $50,000 after taxes and rentWhat is left of $100,000 after taxes and rentHouseholds without a carThe price of an extra bedroomHomes with four or more bedroomsHouseholds in the same home since before 2000Homes that are detached housesHome prices measured in years of incomePrice-to-rent ratioInterest paid on a 30-year mortgageWhat ten years of rent add up toHours of work to pay the rentHousing statistics: Dublin, CACaliforniaNational studyAll studies
+
+## Frequently asked questions
+
+### Can I use these figures in an article?
+
+You can republish these figures and charts if you credit Aptologia with a link to this page.
+
+### How old is the data?
+
+The local figures come from the Census survey for 2020–2024, the latest one that covers every city and county.
+
+## Sources
+
+- U.S. Census Bureau, American Community Survey 2020–2024, five-year estimates.
+## How to cite this
+
+Aptologia (December 2026). Years to save a down payment in Dublin, CA. https://www.aptologia.com/us/housing-studies/years-to-save-for-a-house/dublin-ca
