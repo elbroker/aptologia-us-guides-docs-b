@@ -1,0 +1,81 @@
+---
+title: "Boone County, KY: 12.8% of Rentals Cost $2,000 or More"
+description: "12.8% of rented homes in Boone County, KY cost $2,000 a month or more."
+---
+
+# Boone County, KY: 12.8% of Rentals Cost $2,000 or More
+
+*12.8% of rented homes in Boone County, KY cost $2,000 a month or more.*
+
+According to Aptologia, 12.8% of rented homes in Boone County, KY cost $2,000 a month or more. ([Aptologia](https://www.aptologia.com/us/housing-studies/rent-over-2000/boone-county-ky))
+
+## Rentals that cost $2,000 or more in Boone County, KY
+
+12.8% of rented homes in Boone County, KY cost $2,000 a month or more.
+
+## Key findings
+
+- The figure is higher than in Kentucky, 3.9%, and lower than in the United States, 24.3%.
+- It ranks 305 of 621 counties with 100,000 people or more, from highest to lowest.
+- The range goes from 1.2% in Marshall County, AL to 82.2% in San Mateo County, CA.
+SVG
+
+### Copy this chart to your site
+
+<a href="https://www.aptologia.com/us/housing-studies/rent-over-2000/boone-county-ky"><img src="https://www.aptologia.com/us/charts/rent-over-2000/boone-county-ky.svg" alt="Rentals that cost $2,000 or more: Boone County, KY" style="max-width:100%;height:auto"></a><p>Source: <a href="https://www.aptologia.com/us/housing-studies/rent-over-2000/boone-county-ky">Aptologia</a></p>
+
+## Other large counties in Kentucky
+
+| Place | Rentals that cost $2,000 or more |
+| --- | --- |
+| Jefferson County, KY | 6.2% |
+| Fayette County, KY | 6.2% |
+| Kenton County, KY | 7.8% |
+| Warren County, KY | 4.1% |
+| Hardin County, KY | 3.3% |
+| Daviess County, KY | 2.3% |
+| Madison County, KY | 1.4% |
+
+## The figures behind it
+
+|  | Boone County, KY | Kentucky | U.S. |
+| --- | --- | --- | --- |
+| Typical household income | $99,414 | $63,726 | $80,734 |
+| Typical rent with utilities | $1,373 | $967 | $1,413 |
+| Typical 1-bedroom rent | $1,068 | $799 | $1,235 |
+| Typical 2-bedroom rent | $1,415 | $968 | $1,407 |
+| Typical home value | $277,300 | $205,600 | $332,700 |
+| Typical property tax | $2,372 | $1,544 | $3,119 |
+
+## How we calculated it
+
+Rented homes whose rent with utilities is $2,000 or more a month, out of all that pay cash rent.
+
+“Typical” means the median: half are above it and half below. Survey figures have a margin of error, larger in smaller places.
+
+## Download the data
+
+CSV file for every state, county and city
+
+You can republish these figures and charts if you credit Aptologia with a link to this page.
+
+## Related
+
+The cost of living aloneThe salary you need to rent aloneThe income gap to buy a homeMortgage payment vs. rentYears to save a down paymentWork days it takes to pay property taxRenters who spend 30% or more of income on rentRenters who spend half their income on rentHomes sitting emptyHomes built before 1960Homes built since 2020Workers who travel an hour or moreDays a year spent commutingPeople who work from homeMillion-dollar homesHomes worth less than $200,000Owners without a mortgageHouseholds that rent their homeWhat higher mortgage rates costWhat is left of $50,000 after taxes and rentWhat is left of $100,000 after taxes and rentHouseholds without a carThe price of an extra bedroomHomes with four or more bedroomsHouseholds in the same home since before 2000Homes that are detached housesHome prices measured in years of incomePrice-to-rent ratioInterest paid on a 30-year mortgageWhat ten years of rent add up toHours of work to pay the rentHousing statistics: Boone County, KYKentuckyNational studyAll studies
+
+## Frequently asked questions
+
+### Can I use these figures in an article?
+
+You can republish these figures and charts if you credit Aptologia with a link to this page.
+
+### How old is the data?
+
+The local figures come from the Census survey for 2020–2024, the latest one that covers every city and county.
+
+## Sources
+
+- U.S. Census Bureau, American Community Survey 2020–2024, five-year estimates.
+## How to cite this
+
+Aptologia (December 2026). Rentals that cost $2,000 or more in Boone County, KY. https://www.aptologia.com/us/housing-studies/rent-over-2000/boone-county-ky

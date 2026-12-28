@@ -1,0 +1,84 @@
+---
+title: "Sheboygan County, WI: 34.0% of Renters Spend 30% or More of Income on Rent"
+description: "34.0% of renters in Sheboygan County, WI spend 30% or more of their income on rent."
+---
+
+# Sheboygan County, WI: 34.0% of Renters Spend 30% or More of Income on Rent
+
+*34.0% of renters in Sheboygan County, WI spend 30% or more of their income on rent.*
+
+According to Aptologia, 34.0% of renters in Sheboygan County, WI spend 30% or more of their income on rent. (https://www.aptologia.com/us/housing-studies/rent-burden/sheboygan-county-wi)
+
+## Renters who spend 30% or more of income on rent in Sheboygan County, WI
+
+34.0% of renters in Sheboygan County, WI spend 30% or more of their income on rent.
+
+## Key findings
+
+- The figure is lower than in Wisconsin, 43.7%, and lower than in the United States, 51.1%.
+- It ranks 2 of 621 counties with 100,000 people or more, from lowest to highest.
+- The range goes from 32.7% in Benton County, AR to 65.4% in Osceola County, FL.
+SVG
+
+### Copy this chart to your site
+
+<a href="https://www.aptologia.com/us/housing-studies/rent-burden/sheboygan-county-wi"><img src="https://www.aptologia.com/us/charts/rent-burden/sheboygan-county-wi.svg" alt="Renters who spend 30% or more of income on rent: Sheboygan County, WI" style="max-width:100%;height:auto"></a><p>Source: <a href="https://www.aptologia.com/us/housing-studies/rent-burden/sheboygan-county-wi">Aptologia</a></p>
+
+## Other large counties in Wisconsin
+
+| Place | Renters who spend 30% or more of income on rent |
+| --- | --- |
+| Milwaukee County, WI | 48.4% |
+| Dane County, WI | 47.8% |
+| Waukesha County, WI | 44.8% |
+| Brown County, WI | 40.9% |
+| Racine County, WI | 43.1% |
+| Outagamie County, WI | 36.9% |
+| Winnebago County, WI | 41.2% |
+| Kenosha County, WI | 47.3% |
+| Rock County, WI | 42.9% |
+| Marathon County, WI | 42.0% |
+
+## The figures behind it
+
+|  | Sheboygan County, WI | Wisconsin | U.S. |
+| --- | --- | --- | --- |
+| Typical household income | $73,094 | $77,485 | $80,734 |
+| Typical rent with utilities | $934 | $1,087 | $1,413 |
+| Typical 1-bedroom rent | $766 | $909 | $1,235 |
+| Typical 2-bedroom rent | $993 | $1,106 | $1,407 |
+| Typical home value | $232,700 | $266,500 | $332,700 |
+| Typical property tax | $3,236 | $3,792 | $3,119 |
+
+## How we calculated it
+
+Renter households whose rent with utilities takes 30% or more of income, out of all those with a known figure. The federal housing agency calls them cost-burdened.
+
+“Typical” means the median: half are above it and half below. Survey figures have a margin of error, larger in smaller places.
+
+## Download the data
+
+CSV file for every state, county and city
+
+You can republish these figures and charts if you credit Aptologia with a link to this page.
+
+## Related
+
+The cost of living aloneThe salary you need to rent aloneThe income gap to buy a homeMortgage payment vs. rentYears to save a down paymentWork days it takes to pay property taxRenters who spend half their income on rentHomes sitting emptyHomes built before 1960Homes built since 2020Workers who travel an hour or moreDays a year spent commutingPeople who work from homeRentals that cost $2,000 or moreMillion-dollar homesHomes worth less than $200,000Owners without a mortgageHouseholds that rent their homeWhat higher mortgage rates costWhat is left of $50,000 after taxes and rentWhat is left of $100,000 after taxes and rentHouseholds without a carThe price of an extra bedroomHomes with four or more bedroomsHouseholds in the same home since before 2000Homes that are detached housesHome prices measured in years of incomePrice-to-rent ratioInterest paid on a 30-year mortgageWhat ten years of rent add up toHours of work to pay the rentHousing statistics: Sheboygan County, WIWisconsinNational studyAll studies
+
+## Frequently asked questions
+
+### Can I use these figures in an article?
+
+You can republish these figures and charts if you credit Aptologia with a link to this page.
+
+### How old is the data?
+
+The local figures come from the Census survey for 2020–2024, the latest one that covers every city and county.
+
+## Sources
+
+- U.S. Census Bureau, American Community Survey 2020–2024, five-year estimates.
+## How to cite this
+
+Aptologia (December 2026). Renters who spend 30% or more of income on rent in Sheboygan County, WI. https://www.aptologia.com/us/housing-studies/rent-burden/sheboygan-county-wi
