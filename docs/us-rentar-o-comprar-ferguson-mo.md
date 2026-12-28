@@ -1,0 +1,84 @@
+---
+title: "Rentar o comprar en Ferguson, MO: $1,119 o $736 al mes"
+description: "Mes a mes cuesta menos comprar en Ferguson, MO: $736 de hipoteca y predial por la vivienda típica, frente a una renta mediana de $1,119. Hace falta el"
+---
+
+# Rentar o comprar en Ferguson, MO: $1,119 o $736 al mes
+
+*Mes a mes cuesta menos comprar en Ferguson, MO: $736 de hipoteca y predial por la vivienda típica, frente a una renta mediana de $1,119. Hace falta el 20% de enganche.*
+
+Según Aptología, mes a mes cuesta menos comprar en Ferguson, MO: $736 de hipoteca y predial por la vivienda típica, frente a una renta mediana de $1,119. ([Aptología](https://www.aptologia.com/us/rentar-o-comprar/ferguson-mo))
+
+## ¿Es más barato rentar o comprar en Ferguson, MO?
+
+Mes a mes cuesta menos comprar en Ferguson, MO: $736 de hipoteca y predial por la vivienda típica, frente a una renta mediana de $1,119. Hace falta el 20% de enganche.
+
+## Lo que cuesta ser dueño al mes
+
+| Concepto | Al mes |
+| --- | --- |
+| Capital e intereses | $597 |
+| Impuesto predial | $138 |
+| Total sin seguro | $736 |
+| De eso, intereses el primer año | $528 |
+
+Vivienda típica de $109,900, 20% de enganche ($21,980), 30 años al 7.21%. El seguro, los arreglos y la cuota de HOA van aparte.
+
+La vivienda propia típica suele ser más grande que la rentada, así que se compara lo que la gente paga, no dos casas iguales.
+
+## Con otras tasas
+
+| Tasa | Comprar al mes | Frente a la renta |
+| --- | --- | --- |
+| 4% | $558 | −$561 |
+| 5% | $610 | −$509 |
+| 6% | $666 | −$453 |
+| 7% | $723 | −$396 |
+| 8% | $784 | −$335 |
+
+## Ferguson en comparación
+
+| Lugar | Renta | Comprar | Años de renta en el precio |
+| --- | --- | --- | --- |
+| Ferguson, MO | $1,119 | $736 | 8.2 |
+| Misuri | $1,033 | $1,414 | 18.6 |
+| Estados Unidos | $1,413 | $2,068 | 19.6 |
+
+## Lugares cerca de Ferguson
+
+| Lugar | Renta | Comprar | Años de renta en el precio |
+| --- | --- | --- | --- |
+| Berkeley, MO | $1,074 | $553 | 6.4 |
+| Jennings, MO | $961 | $488 | 6.0 |
+| St. John, MO | $1,159 | $724 | 7.6 |
+| Bellefontaine Neighbors, MO | $1,151 | $686 | 7.2 |
+| Florissant, MO | $1,288 | $982 | 9.6 |
+| Black Jack, MO | $1,166 | $1,291 | 13.8 |
+| St. Ann, MO | $976 | $855 | 10.8 |
+| Overland, MO | $1,112 | $883 | 9.9 |
+| Glasgow Village, MO | $1,229 | $475 | 4.7 |
+| Spanish Lake, MO | $1,160 | $930 | 9.7 |
+| University City, MO | $1,319 | $1,970 | 19.4 |
+| Old Jamestown, MO | $1,835 | $1,583 | 10.7 |
+
+## Relacionado
+
+Ingreso para comprarIngreso para rentarSalario por hora para rentarEnganchePrecio frente al ingresoInforme de viviendaCosto de vidaLas más baratas de MisuriDatos de vivienda de EE. UU.
+
+## Preguntas frecuentes
+
+### ¿Cuántos años de renta vale una casa en Ferguson, MO?
+
+8.2: la vivienda típica cuesta 8.2 años de renta mediana.
+
+### ¿Cuándo conviene comprar?
+
+Cuando piensas quedarte lo suficiente para recuperar los gastos de comprar y vender, y te queda ahorro después del enganche. Entre más tiempo, mayor parte de cada pago es ahorro tuyo.
+
+## De dónde sale
+
+- Oficina del Censo de EE. UU., Encuesta sobre la Comunidad, estimación de 5 años 2020–2024: medianas de valor de la vivienda, ingreso del hogar, renta bruta (con servicios) e impuesto predial.
+- Freddie Mac, encuesta semanal de tasas: promedio fijo a 30 años de 7.21% el 24 de diciembre de 2026.
+## Cómo citar este dato
+
+Aptologia (diciembre de 2026). ¿Es más barato rentar o comprar en Ferguson, MO? https://www.aptologia.com/us/rentar-o-comprar/ferguson-mo
