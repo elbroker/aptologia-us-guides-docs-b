@@ -1,0 +1,84 @@
+---
+title: "Nassau County, NY: 18.1% of Households Rent"
+description: "18.1% of households in Nassau County, NY rent their home."
+---
+
+# Nassau County, NY: 18.1% of Households Rent
+
+*18.1% of households in Nassau County, NY rent their home.*
+
+According to Aptologia, 18.1% of households in Nassau County, NY rent their home. (https://www.aptologia.com/us/housing-studies/households-that-rent/nassau-county-ny)
+
+## Households that rent their home in Nassau County, NY
+
+18.1% of households in Nassau County, NY rent their home.
+
+## Key findings
+
+- The figure is lower than in New York, 45.7%, and lower than in the United States, 34.8%.
+- It ranks 29 of 621 counties with 100,000 people or more, from lowest to highest.
+- The range goes from 12.4% in Sumter County, FL to 79.9% in Bronx County, NY.
+SVG
+
+### Copy this chart to your site
+
+<a href="https://www.aptologia.com/us/housing-studies/households-that-rent/nassau-county-ny"><img src="https://www.aptologia.com/us/charts/households-that-rent/nassau-county-ny.svg" alt="Households that rent their home: Nassau County, NY" style="max-width:100%;height:auto"></a><p>Source: <a href="https://www.aptologia.com/us/housing-studies/households-that-rent/nassau-county-ny">Aptologia</a></p>
+
+## Other large counties in New York
+
+| Place | Households that rent their home |
+| --- | --- |
+| Kings County, NY | 70.5% |
+| Queens County, NY | 55.1% |
+| New York County, NY | 74.9% |
+| Suffolk County, NY | 17.8% |
+| Bronx County, NY | 79.9% |
+| Westchester County, NY | 38.2% |
+| Erie County, NY | 34.2% |
+| Monroe County, NY | 36.3% |
+| Richmond County, NY | 32.3% |
+| Onondaga County, NY | 34.1% |
+
+## The figures behind it
+
+|  | Nassau County, NY | New York | U.S. |
+| --- | --- | --- | --- |
+| Typical household income | $146,202 | $85,974 | $80,734 |
+| Typical rent with utilities | $2,252 | $1,621 | $1,413 |
+| Typical 1-bedroom rent | $1,867 | $1,533 | $1,235 |
+| Typical 2-bedroom rent | $2,251 | $1,620 | $1,407 |
+| Typical home value | $684,700 | $423,800 | $332,700 |
+| Typical property tax | – | $6,582 | $3,119 |
+
+## How we calculated it
+
+Renter-occupied homes out of all occupied homes.
+
+“Typical” means the median: half are above it and half below. Survey figures have a margin of error, larger in smaller places.
+
+## Download the data
+
+CSV file for every state, county and city
+
+You can republish these figures and charts if you credit Aptologia with a link to this page.
+
+## Related
+
+The cost of living aloneThe salary you need to rent aloneYears to save a down paymentRenters who spend 30% or more of income on rentRenters who spend half their income on rentHomes sitting emptyHomes built before 1960Homes built since 2020Workers who travel an hour or moreDays a year spent commutingPeople who work from homeRentals that cost $2,000 or moreMillion-dollar homesHomes worth less than $200,000Owners without a mortgageWhat higher mortgage rates costWhat is left of $50,000 after taxes and rentWhat is left of $100,000 after taxes and rentHouseholds without a carThe price of an extra bedroomHomes with four or more bedroomsHouseholds in the same home since before 2000Homes that are detached housesHome prices measured in years of incomePrice-to-rent ratioInterest paid on a 30-year mortgageWhat ten years of rent add up toHours of work to pay the rentHousing statistics: Nassau County, NYNew YorkNational studyAll studies
+
+## Frequently asked questions
+
+### Can I use these figures in an article?
+
+You can republish these figures and charts if you credit Aptologia with a link to this page.
+
+### How old is the data?
+
+The local figures come from the Census survey for 2020–2024, the latest one that covers every city and county.
+
+## Sources
+
+- U.S. Census Bureau, American Community Survey 2020–2024, five-year estimates.
+## How to cite this
+
+Aptologia (December 2026). Households that rent their home in Nassau County, NY. https://www.aptologia.com/us/housing-studies/households-that-rent/nassau-county-ny
