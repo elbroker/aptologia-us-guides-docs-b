@@ -1,0 +1,116 @@
+---
+title: "Moving from Buffalo, NY to Wichita, KS: Cost of Living Compared"
+description: "If you move from Buffalo, NY to Wichita, KS, rent is 33% lower (median asking rent: $937 a month against $1,395). Overall prices are 6% lower, so $50,"
+---
+
+# Moving from Buffalo, NY to Wichita, KS: Cost of Living Compared
+
+*If you move from Buffalo, NY to Wichita, KS, rent is 33% lower (median asking rent: $937 a month against $1,395). Overall prices are 6% lower, so $50,000 a year in Buffalo, NY goes about as far as $46,800 in Wichita, KS. The two cities are about 1,036 miles apart.*
+
+According to Aptologia, if you move from Buffalo, NY to Wichita, KS, rent is 33% lower (median asking rent: $937 a month against $1,395). (https://www.aptologia.com/us/moving/buffalo-ny-to-wichita-ks)
+
+United States · Compare cities
+
+## Moving from Buffalo, NY to Wichita, KS
+
+If you move from Buffalo, NY to Wichita, KS, rent is 33% lower (median asking rent: $937 a month against $1,395). Overall prices are 6% lower, so $50,000 a year in Buffalo, NY goes about as far as $46,800 in Wichita, KS. The two cities are about 1,036 miles apart.
+
+−33%rent−6%overall prices+16%home value1,036 mistraight-line distance
+
+## Buffalo, NY vs. Wichita, KS
+
+|  | Buffalo, NY | Wichita, KS | Change in Wichita |
+| --- | --- | --- | --- |
+| Median asking rent | $1,395 | $937 | −33% |
+| Typical rent paid | $1,046 | $975 | −7% |
+| Two-bedroom rent paid | $1,016 | $996 | −2% |
+| Home value | $164,200 | $190,800 | +16% |
+| Property tax a year | $1,622 | $2,233 | +38% |
+| Property tax as a share of home value | 0.99% | 1.17% |  |
+| Household income | $50,041 | $64,620 | +29% |
+| Overall prices (U.S. = 100) | 96.5 | 90.3 | −6% |
+| Own their home | 43% | 59% |  |
+| Commute, one way | 20 min | 18 min |  |
+| People (2025) | 274,613 | 400,987 |  |
+
+## Salary you need in Wichita, KS
+
+| If you earn in Buffalo, NY | You need in Wichita, KS |
+| --- | --- |
+| $50,000 | $46,800 |
+| $75,000 | $70,200 |
+| $100,000 | $93,600 |
+| $150,000 | $140,400 |
+
+Based on Regional Price Parities for the Buffalo-Cheektowaga, NY metro area (96.5) and the Wichita, KS metro area (90.3), where the U.S. average is 100. They cover all prices, including housing. State and local income taxes are not included.
+
+## Income you need to rent or buy
+
+| Income a year | Buffalo, NY | Wichita, KS |
+| --- | --- | --- |
+| To rent | $55,800 | $37,500 |
+| To buy a typical home | $41,400 | $49,300 |
+
+Renting: 30% of income goes to rent. Buying: 20% down, a 30-year loan at 6.5%, property tax included, and 28% of income for the payment. Insurance is extra. Moving costs are not included.
+
+Find my apartmentWe search in Wichita, KS for you and confirm it’s still available.
+
+## Plan your move
+
+- Apartments for rent in Wichita, KS
+- Homes for sale in Wichita, KS
+- Buffalo, NY vs. Wichita, KS: cost of living
+- Moving from Wichita, KS to Buffalo, NY
+- Moving checklist
+- Cost of living calculator: Wichita, KS
+- Cost of living calculator: Buffalo, NY
+- Best places to live in Kansas
+- Best places to live in New York
+- Cost of living in Wichita, KS
+- Property tax in Wichita, KS
+## Cheapest big cities to move to from Buffalo, NY
+
+- Brownsville, TX (prices 85.3)
+- Laredo, TX (prices 86.4)
+- Columbus, GA (prices 87.3)
+- Little Rock, AR (prices 88.6)
+- Tulsa, OK (prices 88.7)
+- El Paso, TX (prices 89.5)
+- Mobile, AL (prices 89.5)
+- Oklahoma City, OK (prices 89.8)
+- Augusta, GA (prices 89.9)
+- Winston-Salem, NC (prices 90.0)
+## Other moves from Buffalo, NY
+
+- Buffalo, NY to Rochester, NY
+- Buffalo, NY to Cleveland, OH
+- Buffalo, NY to Pittsburgh, PA
+- Buffalo, NY to Akron, OH
+- Buffalo, NY to Detroit, MI
+- Buffalo, NY to Toledo, OH
+- Buffalo, NY to Baltimore, MD
+- Buffalo, NY to Philadelphia, PA
+## Questions
+
+### Is it cheaper to live in Wichita, KS than in Buffalo, NY?
+
+If you move from Buffalo, NY to Wichita, KS, rent is 33% lower (median asking rent: $937 a month against $1,395). Overall prices are 6% lower, so $50,000 a year in Buffalo, NY goes about as far as $46,800 in Wichita, KS. The two cities are about 1,036 miles apart.
+
+### How much do I need to earn in Wichita, KS to live like I do in Buffalo, NY?
+
+About $46,800 a year for every $50,000 you earn in Buffalo, NY, based on overall prices.
+
+### Is property tax higher in Wichita, KS?
+
+Yes. Owners in Wichita, KS pay about 1.17% of the home value a year, against 0.99% in Buffalo, NY.
+
+### How far is Wichita, KS from Buffalo, NY?
+
+About 1,036 miles in a straight line. Driving distance is longer.
+
+Sources: asking rents from homes listed on December 18, 2026; U.S. Census Bureau, American Community Survey 5-year estimates (2020–2024); population estimates for July 1, 2025; Bureau of Economic Analysis, Regional Price Parities (2024).
+
+- Ver en español
+Original page with full data and charts: https://www.aptologia.com/us/moving/buffalo-ny-to-wichita-ks
+
+Aptología
