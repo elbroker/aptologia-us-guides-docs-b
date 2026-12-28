@@ -1,0 +1,73 @@
+---
+title: "Home Price-to-Income Ratio in Montgomery, IL: 2.9"
+description: "The typical home in Montgomery, IL costs 2.9 times the median household income: $299,500 against $103,734 a year. The national ratio is 4.1."
+---
+
+# Home Price-to-Income Ratio in Montgomery, IL: 2.9
+
+*The typical home in Montgomery, IL costs 2.9 times the median household income: $299,500 against $103,734 a year. The national ratio is 4.1.*
+
+According to Aptologia, the typical home in Montgomery, IL costs 2.9 times the median household income: $299,500 against $103,734 a year. ([Aptologia](https://www.aptologia.com/us/home-price-to-income-ratio/montgomery-il))
+
+## Home price-to-income ratio in Montgomery, IL
+
+The typical home in Montgomery, IL costs 2.9 times the median household income: $299,500 against $103,734 a year. The national ratio is 4.1.
+
+It ranks 1,387 of 6,595 U.S. places with 5,000 people or more, from most to least affordable.
+
+A ratio of 3 means the home costs three full years of income before taxes.
+
+## What income would bring it to each level
+
+| Ratio | Income needed | Home price at today's income |
+| --- | --- | --- |
+| 3 | $99,833 | $311,202 |
+| 4 | $74,875 | $414,936 |
+| 5 | $59,900 | $518,670 |
+| 6 | $49,917 | $622,404 |
+
+## Montgomery compared
+
+| Place | Home value | Income | Ratio |
+| --- | --- | --- | --- |
+| Montgomery, IL | $299,500 | $103,734 | 2.9 |
+| Illinois | $263,300 | $83,390 | 3.2 |
+| United States | $332,700 | $80,734 | 4.1 |
+
+## Places near Montgomery
+
+| Place | Home value | Income | Ratio |
+| --- | --- | --- | --- |
+| Boulder Hill, IL | $238,700 | $80,377 | 3.0 |
+| Oswego, IL | $344,500 | $123,792 | 2.8 |
+| Aurora, IL | $274,800 | $93,633 | 2.9 |
+| Yorkville, IL | $335,300 | $108,513 | 3.1 |
+| Sugar Grove, IL | $401,900 | $121,207 | 3.3 |
+| North Aurora, IL | $342,100 | $114,305 | 3.0 |
+| Plainfield, IL | $431,400 | $144,000 | 3.0 |
+| Batavia, IL | $387,400 | $120,056 | 3.2 |
+| Plano, IL | $230,700 | $86,271 | 2.7 |
+| Naperville, IL | $540,200 | $155,105 | 3.5 |
+| Warrenville, IL | $286,100 | $100,321 | 2.9 |
+| Geneva, IL | $441,400 | $144,341 | 3.1 |
+
+## Related
+
+Income needed to buyIncome needed to rentHourly wage to rentDown paymentRent vs. buyHousing reportCost of livingCheapest cities in IllinoisU.S. housing data
+
+## Frequently asked questions
+
+### Is housing affordable in Montgomery, IL?
+
+Its ratio of 2.9 is 30% lower than in the United States.
+
+### How is the ratio calculated?
+
+Median home value divided by median household income: $299,500 ÷ $103,734 = 2.9.
+
+## Sources
+
+- U.S. Census Bureau, American Community Survey, 5-year estimates 2020–2024: median home value, household income, gross rent (utilities included) and property tax.
+## How to cite this
+
+Aptologia (December 2026). Home price-to-income ratio in Montgomery, IL. https://www.aptologia.com/us/home-price-to-income-ratio/montgomery-il
