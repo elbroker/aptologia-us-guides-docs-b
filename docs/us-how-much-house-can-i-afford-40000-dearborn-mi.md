@@ -1,0 +1,74 @@
+---
+title: "$40,000 Salary in Dearborn, MI: Rent and Home You Can Afford"
+description: "On $40,000 a year in Dearborn, MI you can pay up to $1,000 in rent; the median is $1,327. You could buy a home of about $135,166, and the typical one "
+---
+
+# $40,000 Salary in Dearborn, MI: Rent and Home You Can Afford
+
+*On $40,000 a year in Dearborn, MI you can pay up to $1,000 in rent; the median is $1,327. You could buy a home of about $135,166, and the typical one is worth $218,800.*
+
+According to Aptologia, on $40,000 a year in Dearborn, MI you can pay up to $1,000 in rent; the median is $1,327. ([Aptologia](https://www.aptologia.com/us/how-much-house-can-i-afford/40000/dearborn-mi))
+
+## Can you afford to live in Dearborn, MI on $40,000 a year?
+
+On $40,000 a year in Dearborn, MI you can pay up to $1,000 in rent; the median is $1,327. You could buy a home of about $135,166, and the typical one is worth $218,800.
+
+## Renting
+
+| Size | Median rent | Share of your income |
+| --- | --- | --- |
+| 1 bedroom | $900 | 27% |
+| 2 bedrooms | $1,341 | 40% |
+| All sizes | $1,327 | 40% |
+
+## Buying
+
+| With 20% down |  |
+| --- | --- |
+| Payment you can carry (28%) | $933 |
+| Payment on the typical home | $1,511 |
+| Home you can afford | $135,166 |
+| Income needed for the typical home | $64,750 |
+
+To buy the typical home on this salary you would need about 59% down ($128,754).
+
+$40,000 a year is $19.23 an hour full time. It is 39% lower than the median household in Dearborn, MI ($65,324).
+
+## Other salaries here
+
+| Salary | Rent at 30% | Home you can afford |
+| --- | --- | --- |
+| $40,000 | $1,000 | $135,166 |
+| $50,000 | $1,250 | $168,957 |
+| $60,000 | $1,500 | $202,749 |
+| $70,000 | $1,750 | $236,540 |
+| $75,000 | $1,875 | $253,436 |
+| $80,000 | $2,000 | $270,332 |
+| $90,000 | $2,250 | $304,123 |
+| $100,000 | $2,500 | $337,914 |
+| $120,000 | $3,000 | $405,497 |
+| $150,000 | $3,750 | $506,872 |
+| $200,000 | $5,000 | $675,829 |
+| $250,000 | $6,250 | $844,786 |
+
+## $40,000 in nearby large cities
+
+Detroit, MIWarren, MISterling Heights, MIAnn Arbor, MIToledo, OHLansing, MICleveland, OHAkron, OHFort Wayne, INColumbus, OH
+
+## Related
+
+Income needed to rentHourly wage to rentIncome needed to buyRent vs. buyHousing report$40,000 in the whole countryMortgage payment by amountCalculator with your numbersU.S. housing data
+
+## Frequently asked questions
+
+### Is $40,000 a good salary in Dearborn, MI?
+
+Not for the median rent on your own: $1,327 would take 40% of your income.
+
+## Sources
+
+- U.S. Census Bureau, American Community Survey, 5-year estimates 2020–2024: median home value, household income, gross rent (utilities included) and property tax.
+- Freddie Mac, Primary Mortgage Market Survey: 30-year fixed average of 7.21% on December 24, 2026.
+## How to cite this
+
+Aptologia (December 2026). Can you afford to live in Dearborn, MI on $40,000 a year? https://www.aptologia.com/us/how-much-house-can-i-afford/40000/dearborn-mi

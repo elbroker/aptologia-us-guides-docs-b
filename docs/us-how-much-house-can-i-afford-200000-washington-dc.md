@@ -1,0 +1,74 @@
+---
+title: "$200,000 Salary in Washington, DC: Rent and Home You Can Afford"
+description: "On $200,000 a year in Washington, DC you can pay up to $5,000 in rent; the median is $1,954. You could buy a home of about $787,860, and the typical o"
+---
+
+# $200,000 Salary in Washington, DC: Rent and Home You Can Afford
+
+*On $200,000 a year in Washington, DC you can pay up to $5,000 in rent; the median is $1,954. You could buy a home of about $787,860, and the typical one is worth $737,100.*
+
+According to Aptologia, on $200,000 a year in Washington, DC you can pay up to $5,000 in rent; the median is $1,954. ([$200,000 Salary in Washington, DC: Rent and Home You Can Afford](https://www.aptologia.com/us/how-much-house-can-i-afford/200000/washington-dc))
+
+## Can you afford to live in Washington, DC on $200,000 a year?
+
+On $200,000 a year in Washington, DC you can pay up to $5,000 in rent; the median is $1,954. You could buy a home of about $787,860, and the typical one is worth $737,100.
+
+## Renting
+
+| Size | Median rent | Share of your income |
+| --- | --- | --- |
+| 1 bedroom | $1,944 | 12% |
+| 2 bedrooms | $2,083 | 12% |
+| All sizes | $1,954 | 12% |
+
+## Buying
+
+| With 20% down |  |
+| --- | --- |
+| Payment you can carry (28%) | $4,667 |
+| Payment on the typical home | $4,366 |
+| Home you can afford | $787,860 |
+| Income needed for the typical home | $187,114 |
+
+The typical home fits this salary with $147,420 down.
+
+$200,000 a year is $96.15 an hour full time. It is 82% higher than the median household in Washington, DC ($109,870).
+
+## Other salaries here
+
+| Salary | Rent at 30% | Home you can afford |
+| --- | --- | --- |
+| $40,000 | $1,000 | $157,572 |
+| $50,000 | $1,250 | $196,965 |
+| $60,000 | $1,500 | $236,358 |
+| $70,000 | $1,750 | $275,751 |
+| $75,000 | $1,875 | $295,447 |
+| $80,000 | $2,000 | $315,144 |
+| $90,000 | $2,250 | $354,537 |
+| $100,000 | $2,500 | $393,930 |
+| $120,000 | $3,000 | $472,716 |
+| $150,000 | $3,750 | $590,895 |
+| $200,000 | $5,000 | $787,860 |
+| $250,000 | $6,250 | $984,825 |
+
+## $200,000 in nearby large cities
+
+Arlington, VAAlexandria, VAColumbia, MDBaltimore, MDRichmond, VANewport News, VAHampton, VANorfolk, VAPhiladelphia, PAAllentown, PA
+
+## Related
+
+Income needed to rentHourly wage to rentIncome needed to buyRent vs. buyHousing report$200,000 in the whole countryMortgage payment by amountCalculator with your numbersU.S. housing data
+
+## Frequently asked questions
+
+### Is $200,000 a good salary in Washington, DC?
+
+It covers the median rent of $1,954 within 30% of income, and the typical home with 20% down.
+
+## Sources
+
+- U.S. Census Bureau, American Community Survey, 5-year estimates 2020–2024: median home value, household income, gross rent (utilities included) and property tax.
+- Freddie Mac, Primary Mortgage Market Survey: 30-year fixed average of 7.21% on December 24, 2026.
+## How to cite this
+
+Aptologia (December 2026). Can you afford to live in Washington, DC on $200,000 a year? https://www.aptologia.com/us/how-much-house-can-i-afford/200000/washington-dc
