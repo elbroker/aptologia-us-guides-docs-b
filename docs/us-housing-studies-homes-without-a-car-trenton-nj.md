@@ -1,0 +1,84 @@
+---
+title: "Trenton, NJ: 26.7% of Households Have No Car"
+description: "26.7% of households in Trenton, NJ have no car."
+---
+
+# Trenton, NJ: 26.7% of Households Have No Car
+
+*26.7% of households in Trenton, NJ have no car.*
+
+According to Aptologia, 26.7% of households in Trenton, NJ have no car. (https://www.aptologia.com/us/housing-studies/homes-without-a-car/trenton-nj)
+
+## Households without a car in Trenton, NJ
+
+26.7% of households in Trenton, NJ have no car.
+
+## Key findings
+
+- The figure is higher than in New Jersey, 11.1%, and higher than in the United States, 8.4%.
+- It ranks 18 of 876 cities with 50,000 people or more, from highest to lowest.
+- The range goes from 0.7% in Eagle Mountain, UT to 55.3% in New York, NY.
+SVG
+
+### Copy this chart to your site
+
+<a href="https://www.aptologia.com/us/housing-studies/homes-without-a-car/trenton-nj"><img src="https://www.aptologia.com/us/charts/homes-without-a-car/trenton-nj.svg" alt="Households without a car: Trenton, NJ" style="max-width:100%;height:auto"></a><p>Source: <a href="https://www.aptologia.com/us/housing-studies/homes-without-a-car/trenton-nj">Aptologia</a></p>
+
+## Nearby cities
+
+| Place | Households without a car |
+| --- | --- |
+| Levittown, PA | 4.0% |
+| Philadelphia, PA | 27.9% |
+| New Brunswick, NJ | 26.4% |
+| Camden, NJ | 30.8% |
+| Lakewood, NJ | 10.0% |
+| Plainfield, NJ | 12.7% |
+| Perth Amboy, NJ | 20.9% |
+| Toms River, NJ | 6.1% |
+| Bethlehem, PA | 10.7% |
+| Elizabeth, NJ | 20.6% |
+
+## The figures behind it
+
+|  | Trenton, NJ | New Jersey | U.S. |
+| --- | --- | --- | --- |
+| Typical household income | $52,537 | $103,556 | $80,734 |
+| Typical rent with utilities | $1,294 | $1,720 | $1,413 |
+| Typical 1-bedroom rent | $997 | $1,465 | $1,235 |
+| Typical 2-bedroom rent | $1,341 | $1,804 | $1,407 |
+| Typical home value | $160,700 | $454,400 | $332,700 |
+| Typical property tax | $4,404 | $9,590 | $3,119 |
+
+## How we calculated it
+
+Occupied homes with no vehicle available, out of all occupied homes.
+
+“Typical” means the median: half are above it and half below. Survey figures have a margin of error, larger in smaller places.
+
+## Download the data
+
+CSV file for every state, county and city
+
+You can republish these figures and charts if you credit Aptologia with a link to this page.
+
+## Related
+
+The cost of living aloneThe salary you need to rent aloneThe income gap to buy a homeMortgage payment vs. rentYears to save a down paymentWork days it takes to pay property taxRenters who spend 30% or more of income on rentRenters who spend half their income on rentHomes sitting emptyHomes built before 1960Homes built since 2020Workers who travel an hour or moreDays a year spent commutingPeople who work from homeRentals that cost $2,000 or moreMillion-dollar homesHomes worth less than $200,000Owners without a mortgageHouseholds that rent their homeWhat higher mortgage rates costWhat is left of $50,000 after taxes and rentWhat is left of $100,000 after taxes and rentThe price of an extra bedroomHomes with four or more bedroomsHouseholds in the same home since before 2000Homes that are detached housesHome prices measured in years of incomePrice-to-rent ratioInterest paid on a 30-year mortgageWhat ten years of rent add up toHours of work to pay the rentHousing statistics: Trenton, NJNew JerseyNational studyAll studies
+
+## Frequently asked questions
+
+### Can I use these figures in an article?
+
+You can republish these figures and charts if you credit Aptologia with a link to this page.
+
+### How old is the data?
+
+The local figures come from the Census survey for 2020–2024, the latest one that covers every city and county.
+
+## Sources
+
+- U.S. Census Bureau, American Community Survey 2020–2024, five-year estimates.
+## How to cite this
+
+Aptologia (December 2026). Households without a car in Trenton, NJ. https://www.aptologia.com/us/housing-studies/homes-without-a-car/trenton-nj
