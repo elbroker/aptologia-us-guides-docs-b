@@ -1,0 +1,74 @@
+---
+title: "$70,000 Salary in Olathe, KS: Rent and Home You Can Afford"
+description: "On $70,000 a year in Olathe, KS you can pay up to $1,750 in rent; the median is $1,314. You could buy a home of about $254,727, and the typical one is"
+---
+
+# $70,000 Salary in Olathe, KS: Rent and Home You Can Afford
+
+*On $70,000 a year in Olathe, KS you can pay up to $1,750 in rent; the median is $1,314. You could buy a home of about $254,727, and the typical one is worth $364,700.*
+
+According to Aptologia, on $70,000 a year in Olathe, KS you can pay up to $1,750 in rent; the median is $1,314. (https://www.aptologia.com/us/how-much-house-can-i-afford/70000/olathe-ks)
+
+## Can you afford to live in Olathe, KS on $70,000 a year?
+
+On $70,000 a year in Olathe, KS you can pay up to $1,750 in rent; the median is $1,314. You could buy a home of about $254,727, and the typical one is worth $364,700.
+
+## Renting
+
+| Size | Median rent | Share of your income |
+| --- | --- | --- |
+| 1 bedroom | $1,131 | 19% |
+| 2 bedrooms | $1,324 | 23% |
+| All sizes | $1,314 | 23% |
+
+## Buying
+
+| With 20% down |  |
+| --- | --- |
+| Payment you can carry (28%) | $1,633 |
+| Payment on the typical home | $2,338 |
+| Home you can afford | $254,727 |
+| Income needed for the typical home | $100,221 |
+
+To buy the typical home on this salary you would need about 48% down ($176,721).
+
+$70,000 a year is $33.65 an hour full time. It is 39% lower than the median household in Olathe, KS ($114,009).
+
+## Other salaries here
+
+| Salary | Rent at 30% | Home you can afford |
+| --- | --- | --- |
+| $40,000 | $1,000 | $145,558 |
+| $50,000 | $1,250 | $181,948 |
+| $60,000 | $1,500 | $218,337 |
+| $70,000 | $1,750 | $254,727 |
+| $75,000 | $1,875 | $272,922 |
+| $80,000 | $2,000 | $291,116 |
+| $90,000 | $2,250 | $327,506 |
+| $100,000 | $2,500 | $363,896 |
+| $120,000 | $3,000 | $436,675 |
+| $150,000 | $3,750 | $545,843 |
+| $200,000 | $5,000 | $727,791 |
+| $250,000 | $6,250 | $909,739 |
+
+## $70,000 in nearby large cities
+
+Overland Park, KSKansas City, KSKansas City, MOLee's Summit, MOIndependence, MOTopeka, KSSpringfield, MOColumbia, MOLincoln, NEOmaha, NE
+
+## Related
+
+Income needed to rentHourly wage to rentIncome needed to buyRent vs. buyHousing report$70,000 in the whole countryMortgage payment by amountCalculator with your numbersU.S. housing data
+
+## Frequently asked questions
+
+### Is $70,000 a good salary in Olathe, KS?
+
+It covers the median rent of $1,314 within 30% of income, but not the typical home with 20% down.
+
+## Sources
+
+- U.S. Census Bureau, American Community Survey, 5-year estimates 2020–2024: median home value, household income, gross rent (utilities included) and property tax.
+- Freddie Mac, Primary Mortgage Market Survey: 30-year fixed average of 7.21% on December 24, 2026.
+## How to cite this
+
+Aptologia (December 2026). Can you afford to live in Olathe, KS on $70,000 a year? https://www.aptologia.com/us/how-much-house-can-i-afford/70000/olathe-ks

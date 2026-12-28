@@ -1,0 +1,74 @@
+---
+title: "$60,000 Salary in St. Petersburg, FL: Rent and Home You Can Afford"
+description: "On $60,000 a year in St. Petersburg, FL you can pay up to $1,500 in rent; the median is $1,663. You could buy a home of about $233,769, and the typica"
+---
+
+# $60,000 Salary in St. Petersburg, FL: Rent and Home You Can Afford
+
+*On $60,000 a year in St. Petersburg, FL you can pay up to $1,500 in rent; the median is $1,663. You could buy a home of about $233,769, and the typical one is worth $371,100.*
+
+According to Aptologia, on $60,000 a year in St. (https://www.aptologia.com/us/how-much-house-can-i-afford/60000/st-petersburg-fl)
+
+## Can you afford to live in St. Petersburg, FL on $60,000 a year?
+
+On $60,000 a year in St. Petersburg, FL you can pay up to $1,500 in rent; the median is $1,663. You could buy a home of about $233,769, and the typical one is worth $371,100.
+
+## Renting
+
+| Size | Median rent | Share of your income |
+| --- | --- | --- |
+| 1 bedroom | $1,423 | 28% |
+| 2 bedrooms | $1,782 | 36% |
+| All sizes | $1,663 | 33% |
+
+## Buying
+
+| With 20% down |  |
+| --- | --- |
+| Payment you can carry (28%) | $1,400 |
+| Payment on the typical home | $2,222 |
+| Home you can afford | $233,769 |
+| Income needed for the typical home | $95,248 |
+
+To buy the typical home on this salary you would need about 53% down ($195,263).
+
+$60,000 a year is $28.85 an hour full time. It is 20% lower than the median household in St. Petersburg, FL ($75,192).
+
+## Other salaries here
+
+| Salary | Rent at 30% | Home you can afford |
+| --- | --- | --- |
+| $40,000 | $1,000 | $155,846 |
+| $50,000 | $1,250 | $194,808 |
+| $60,000 | $1,500 | $233,769 |
+| $70,000 | $1,750 | $272,731 |
+| $75,000 | $1,875 | $292,212 |
+| $80,000 | $2,000 | $311,693 |
+| $90,000 | $2,250 | $350,654 |
+| $100,000 | $2,500 | $389,616 |
+| $120,000 | $3,000 | $467,539 |
+| $150,000 | $3,750 | $584,423 |
+| $200,000 | $5,000 | $779,231 |
+| $250,000 | $6,250 | $974,039 |
+
+## $60,000 in nearby large cities
+
+Clearwater, FLTampa, FLRiverview, FLBrandon, FLSpring Hill, FLLakeland, FLCape Coral, FLLehigh Acres, FLOrlando, FLGainesville, FL
+
+## Related
+
+Income needed to rentHourly wage to rentIncome needed to buyRent vs. buyHousing report$60,000 in the whole countryMortgage payment by amountCalculator with your numbersU.S. housing data
+
+## Frequently asked questions
+
+### Is $60,000 a good salary in St. Petersburg, FL?
+
+Not for the median rent on your own: $1,663 would take 33% of your income.
+
+## Sources
+
+- U.S. Census Bureau, American Community Survey, 5-year estimates 2020–2024: median home value, household income, gross rent (utilities included) and property tax.
+- Freddie Mac, Primary Mortgage Market Survey: 30-year fixed average of 7.21% on December 24, 2026.
+## How to cite this
+
+Aptologia (December 2026). Can you afford to live in St. Petersburg, FL on $60,000 a year? https://www.aptologia.com/us/how-much-house-can-i-afford/60000/st-petersburg-fl

@@ -1,0 +1,74 @@
+---
+title: "$70,000 Salary in Waco, TX: Rent and Home You Can Afford"
+description: "On $70,000 a year in Waco, TX you can pay up to $1,750 in rent; the median is $1,165. You could buy a home of about $241,431, and the typical one is w"
+---
+
+# $70,000 Salary in Waco, TX: Rent and Home You Can Afford
+
+*On $70,000 a year in Waco, TX you can pay up to $1,750 in rent; the median is $1,165. You could buy a home of about $241,431, and the typical one is worth $221,700.*
+
+According to Aptologia, on $70,000 a year in Waco, TX you can pay up to $1,750 in rent; the median is $1,165. ([$70,000 Salary in Waco, TX: Rent and Home You Can Afford](https://www.aptologia.com/us/how-much-house-can-i-afford/70000/waco-tx))
+
+## Can you afford to live in Waco, TX on $70,000 a year?
+
+On $70,000 a year in Waco, TX you can pay up to $1,750 in rent; the median is $1,165. You could buy a home of about $241,431, and the typical one is worth $221,700.
+
+## Renting
+
+| Size | Median rent | Share of your income |
+| --- | --- | --- |
+| 1 bedroom | $954 | 16% |
+| 2 bedrooms | $1,193 | 20% |
+| All sizes | $1,165 | 20% |
+
+## Buying
+
+| With 20% down |  |
+| --- | --- |
+| Payment you can carry (28%) | $1,633 |
+| Payment on the typical home | $1,500 |
+| Home you can afford | $241,431 |
+| Income needed for the typical home | $64,279 |
+
+The typical home fits this salary with $44,340 down.
+
+$70,000 a year is $33.65 an hour full time. It is 29% higher than the median household in Waco, TX ($54,365).
+
+## Other salaries here
+
+| Salary | Rent at 30% | Home you can afford |
+| --- | --- | --- |
+| $40,000 | $1,000 | $137,960 |
+| $50,000 | $1,250 | $172,451 |
+| $60,000 | $1,500 | $206,941 |
+| $70,000 | $1,750 | $241,431 |
+| $75,000 | $1,875 | $258,676 |
+| $80,000 | $2,000 | $275,921 |
+| $90,000 | $2,250 | $310,411 |
+| $100,000 | $2,500 | $344,901 |
+| $120,000 | $3,000 | $413,881 |
+| $150,000 | $3,750 | $517,352 |
+| $200,000 | $5,000 | $689,802 |
+| $250,000 | $6,250 | $862,253 |
+
+## $70,000 in nearby large cities
+
+Killeen, TXRound Rock, TXArlington, TXGrand Prairie, TXFort Worth, TXDallas, TXCollege Station, TXIrving, TXMesquite, TXAustin, TX
+
+## Related
+
+Income needed to rentHourly wage to rentIncome needed to buyRent vs. buyHousing report$70,000 in the whole countryMortgage payment by amountCalculator with your numbersU.S. housing data
+
+## Frequently asked questions
+
+### Is $70,000 a good salary in Waco, TX?
+
+It covers the median rent of $1,165 within 30% of income, and the typical home with 20% down.
+
+## Sources
+
+- U.S. Census Bureau, American Community Survey, 5-year estimates 2020–2024: median home value, household income, gross rent (utilities included) and property tax.
+- Freddie Mac, Primary Mortgage Market Survey: 30-year fixed average of 7.21% on December 24, 2026.
+## How to cite this
+
+Aptologia (December 2026). Can you afford to live in Waco, TX on $70,000 a year? https://www.aptologia.com/us/how-much-house-can-i-afford/70000/waco-tx

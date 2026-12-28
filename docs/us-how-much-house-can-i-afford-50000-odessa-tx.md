@@ -1,0 +1,74 @@
+---
+title: "$50,000 Salary in Odessa, TX: Rent and Home You Can Afford"
+description: "On $50,000 a year in Odessa, TX you can pay up to $1,250 in rent; the median is $1,315. You could buy a home of about $177,008, and the typical one is"
+---
+
+# $50,000 Salary in Odessa, TX: Rent and Home You Can Afford
+
+*On $50,000 a year in Odessa, TX you can pay up to $1,250 in rent; the median is $1,315. You could buy a home of about $177,008, and the typical one is worth $223,100.*
+
+According to Aptologia, on $50,000 a year in Odessa, TX you can pay up to $1,250 in rent; the median is $1,315. ([$50,000 Salary in Odessa, TX: Rent and Home You Can Afford](https://www.aptologia.com/us/how-much-house-can-i-afford/50000/odessa-tx))
+
+## Can you afford to live in Odessa, TX on $50,000 a year?
+
+On $50,000 a year in Odessa, TX you can pay up to $1,250 in rent; the median is $1,315. You could buy a home of about $177,008, and the typical one is worth $223,100.
+
+## Renting
+
+| Size | Median rent | Share of your income |
+| --- | --- | --- |
+| 1 bedroom | $1,124 | 27% |
+| 2 bedrooms | $1,299 | 31% |
+| All sizes | $1,315 | 32% |
+
+## Buying
+
+| With 20% down |  |
+| --- | --- |
+| Payment you can carry (28%) | $1,167 |
+| Payment on the typical home | $1,470 |
+| Home you can afford | $177,008 |
+| Income needed for the typical home | $63,020 |
+
+To buy the typical home on this salary you would need about 40% down ($89,331).
+
+$50,000 a year is $24.04 an hour full time. It is 32% lower than the median household in Odessa, TX ($73,472).
+
+## Other salaries here
+
+| Salary | Rent at 30% | Home you can afford |
+| --- | --- | --- |
+| $40,000 | $1,000 | $141,607 |
+| $50,000 | $1,250 | $177,008 |
+| $60,000 | $1,500 | $212,410 |
+| $70,000 | $1,750 | $247,811 |
+| $75,000 | $1,875 | $265,512 |
+| $80,000 | $2,000 | $283,213 |
+| $90,000 | $2,250 | $318,615 |
+| $100,000 | $2,500 | $354,016 |
+| $120,000 | $3,000 | $424,820 |
+| $150,000 | $3,750 | $531,024 |
+| $200,000 | $5,000 | $708,033 |
+| $250,000 | $6,250 | $885,041 |
+
+## $50,000 in nearby large cities
+
+Midland, TXLubbock, TXAbilene, TXAmarillo, TXEl Paso, TXWichita Falls, TXLas Cruces, NMSan Antonio, TXKilleen, TXNew Braunfels, TX
+
+## Related
+
+Income needed to rentHourly wage to rentIncome needed to buyRent vs. buyHousing report$50,000 in the whole countryMortgage payment by amountCalculator with your numbersU.S. housing data
+
+## Frequently asked questions
+
+### Is $50,000 a good salary in Odessa, TX?
+
+Not for the median rent on your own: $1,315 would take 32% of your income.
+
+## Sources
+
+- U.S. Census Bureau, American Community Survey, 5-year estimates 2020–2024: median home value, household income, gross rent (utilities included) and property tax.
+- Freddie Mac, Primary Mortgage Market Survey: 30-year fixed average of 7.21% on December 24, 2026.
+## How to cite this
+
+Aptologia (December 2026). Can you afford to live in Odessa, TX on $50,000 a year? https://www.aptologia.com/us/how-much-house-can-i-afford/50000/odessa-tx
