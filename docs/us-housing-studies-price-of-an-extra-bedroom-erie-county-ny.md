@@ -1,0 +1,84 @@
+---
+title: "Erie County, NY: A Second Bedroom Costs $2,328 a Year"
+description: "Moving from a one-bedroom to a two-bedroom in Erie County, NY costs $2,328 more a year."
+---
+
+# Erie County, NY: A Second Bedroom Costs $2,328 a Year
+
+*Moving from a one-bedroom to a two-bedroom in Erie County, NY costs $2,328 more a year.*
+
+According to Aptologia, moving from a one-bedroom to a two-bedroom in Erie County, NY costs $2,328 more a year. ([Aptologia](https://www.aptologia.com/us/housing-studies/price-of-an-extra-bedroom/erie-county-ny))
+
+## The price of an extra bedroom in Erie County, NY
+
+Moving from a one-bedroom to a two-bedroom in Erie County, NY costs $2,328 more a year.
+
+## Key findings
+
+- The figure is higher than in New York, $1,044, and higher than in the United States, $2,064.
+- It ranks 184 of 609 counties with 100,000 people or more, from lowest to highest.
+- The range goes from $36 in Aiken County, SC to $8,280 in Barnstable County, MA.
+SVG
+
+### Copy this chart to your site
+
+<a href="https://www.aptologia.com/us/housing-studies/price-of-an-extra-bedroom/erie-county-ny"><img src="https://www.aptologia.com/us/charts/price-of-an-extra-bedroom/erie-county-ny.svg" alt="The price of an extra bedroom: Erie County, NY" style="max-width:100%;height:auto"></a><p>Source: <a href="https://www.aptologia.com/us/housing-studies/price-of-an-extra-bedroom/erie-county-ny">Aptologia</a></p>
+
+## Other large counties in New York
+
+| Place | The price of an extra bedroom |
+| --- | --- |
+| Kings County, NY | $1,464 |
+| Queens County, NY | $2,892 |
+| Suffolk County, NY | $4,656 |
+| Bronx County, NY | $1,740 |
+| Nassau County, NY | $4,608 |
+| Westchester County, NY | $3,936 |
+| Monroe County, NY | $3,396 |
+| Richmond County, NY | $3,684 |
+| Onondaga County, NY | $2,880 |
+| Orange County, NY | $5,484 |
+
+## The figures behind it
+
+|  | Erie County, NY | New York | U.S. |
+| --- | --- | --- | --- |
+| Typical household income | $72,839 | $85,974 | $80,734 |
+| Typical rent with utilities | $1,090 | $1,621 | $1,413 |
+| Typical 1-bedroom rent | $916 | $1,533 | $1,235 |
+| Typical 2-bedroom rent | $1,110 | $1,620 | $1,407 |
+| Typical home value | $233,800 | $423,800 | $332,700 |
+| Typical property tax | $4,622 | $6,582 | $3,119 |
+
+## How we calculated it
+
+Typical two-bedroom rent minus typical one-bedroom rent, times 12. Places where the one-bedroom costs the same or more are left out.
+
+“Typical” means the median: half are above it and half below. Survey figures have a margin of error, larger in smaller places.
+
+## Download the data
+
+CSV file for every state, county and city
+
+You can republish these figures and charts if you credit Aptologia with a link to this page.
+
+## Related
+
+The cost of living aloneThe salary you need to rent aloneThe income gap to buy a homeMortgage payment vs. rentYears to save a down paymentWork days it takes to pay property taxRenters who spend 30% or more of income on rentRenters who spend half their income on rentHomes sitting emptyHomes built before 1960Homes built since 2020Workers who travel an hour or moreDays a year spent commutingPeople who work from homeRentals that cost $2,000 or moreMillion-dollar homesHomes worth less than $200,000Owners without a mortgageHouseholds that rent their homeWhat higher mortgage rates costWhat is left of $50,000 after taxes and rentWhat is left of $100,000 after taxes and rentHouseholds without a carHomes with four or more bedroomsHouseholds in the same home since before 2000Homes that are detached housesHome prices measured in years of incomePrice-to-rent ratioInterest paid on a 30-year mortgageWhat ten years of rent add up toHours of work to pay the rentHousing statistics: Erie County, NYNew YorkNational studyAll studies
+
+## Frequently asked questions
+
+### Can I use these figures in an article?
+
+You can republish these figures and charts if you credit Aptologia with a link to this page.
+
+### How old is the data?
+
+The local figures come from the Census survey for 2020–2024, the latest one that covers every city and county.
+
+## Sources
+
+- U.S. Census Bureau, American Community Survey 2020–2024, five-year estimates.
+## How to cite this
+
+Aptologia (December 2026). The price of an extra bedroom in Erie County, NY. https://www.aptologia.com/us/housing-studies/price-of-an-extra-bedroom/erie-county-ny
