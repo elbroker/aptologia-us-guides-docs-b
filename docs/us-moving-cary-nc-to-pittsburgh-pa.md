@@ -1,0 +1,117 @@
+---
+title: "Moving from Cary, NC to Pittsburgh, PA: Cost of Living Compared"
+description: "If you move from Cary, NC to Pittsburgh, PA, rent is 16% lower (median asking rent: $1,599 a month against $1,895). Overall prices are about the same."
+---
+
+# Moving from Cary, NC to Pittsburgh, PA: Cost of Living Compared
+
+*If you move from Cary, NC to Pittsburgh, PA, rent is 16% lower (median asking rent: $1,599 a month against $1,895). Overall prices are about the same. The two cities are about 328 miles apart.*
+
+According to Aptologia, if you move from Cary, NC to Pittsburgh, PA, rent is 16% lower (median asking rent: $1,599 a month against $1,895). (https://www.aptologia.com/us/moving/cary-nc-to-pittsburgh-pa)
+
+United States · Compare cities
+
+## Moving from Cary, NC to Pittsburgh, PA
+
+If you move from Cary, NC to Pittsburgh, PA, rent is 16% lower (median asking rent: $1,599 a month against $1,895). Overall prices are about the same. The two cities are about 328 miles apart.
+
+−16%rent−1%overall prices−65%home value328 mistraight-line distance
+
+## Cary, NC vs. Pittsburgh, PA
+
+|  | Cary, NC | Pittsburgh, PA | Change in Pittsburgh |
+| --- | --- | --- | --- |
+| Median asking rent | $1,895 | $1,599 | −16% |
+| Typical rent paid | $1,738 | $1,261 | −27% |
+| Two-bedroom rent paid | $1,699 | $1,345 | −21% |
+| Home value | $580,200 | $205,800 | −65% |
+| Property tax a year | $4,142 | $1,822 | −56% |
+| Property tax as a share of home value | 0.71% | 0.89% |  |
+| Household income | $134,905 | $65,742 | −51% |
+| Overall prices (U.S. = 100) | 95.9 | 95.2 | −1% |
+| Own their home | 67% | 48% |  |
+| Commute, one way | 22 min | 23 min |  |
+| People (2025) | 183,582 | 307,632 |  |
+
+## Salary you need in Pittsburgh, PA
+
+| If you earn in Cary, NC | You need in Pittsburgh, PA |
+| --- | --- |
+| $50,000 | $49,600 |
+| $75,000 | $74,500 |
+| $100,000 | $99,300 |
+| $135,000 | $134,000 |
+| $150,000 | $148,900 |
+
+Based on Regional Price Parities for the Raleigh-Cary, NC metro area (95.9) and the Pittsburgh, PA metro area (95.2), where the U.S. average is 100. They cover all prices, including housing. State and local income taxes are not included.
+
+## Income you need to rent or buy
+
+| Income a year | Cary, NC | Pittsburgh, PA |
+| --- | --- | --- |
+| To rent | $75,800 | $64,000 |
+| To buy a typical home | $140,500 | $51,100 |
+
+Renting: 30% of income goes to rent. Buying: 20% down, a 30-year loan at 6.5%, property tax included, and 28% of income for the payment. Insurance is extra. Moving costs are not included.
+
+Find my apartmentWe search in Pittsburgh, PA for you and confirm it’s still available.
+
+## Plan your move
+
+- Apartments for rent in Pittsburgh, PA
+- Homes for sale in Pittsburgh, PA
+- Cary, NC vs. Pittsburgh, PA: cost of living
+- Moving from Pittsburgh, PA to Cary, NC
+- Moving checklist
+- Cost of living calculator: Pittsburgh, PA
+- Cost of living calculator: Cary, NC
+- Best places to live in Pennsylvania
+- Best places to live in North Carolina
+- Cost of living in Pittsburgh, PA
+- Property tax in Pittsburgh, PA
+## Cheapest big cities to move to from Cary, NC
+
+- Brownsville, TX (prices 85.3)
+- Laredo, TX (prices 86.4)
+- Columbus, GA (prices 87.3)
+- Little Rock, AR (prices 88.6)
+- Tulsa, OK (prices 88.7)
+- El Paso, TX (prices 89.5)
+- Mobile, AL (prices 89.5)
+- Oklahoma City, OK (prices 89.8)
+- Augusta, GA (prices 89.9)
+- Winston-Salem, NC (prices 90.0)
+## Other moves from Cary, NC
+
+- Cary, NC to Raleigh, NC
+- Cary, NC to Durham, NC
+- Cary, NC to Fayetteville, NC
+- Cary, NC to Greensboro, NC
+- Cary, NC to Winston-Salem, NC
+- Cary, NC to Charlotte, NC
+- Cary, NC to Richmond, VA
+- Cary, NC to Chesapeake, VA
+## Questions
+
+### Is it cheaper to live in Pittsburgh, PA than in Cary, NC?
+
+If you move from Cary, NC to Pittsburgh, PA, rent is 16% lower (median asking rent: $1,599 a month against $1,895). Overall prices are about the same. The two cities are about 328 miles apart.
+
+### How much do I need to earn in Pittsburgh, PA to live like I do in Cary, NC?
+
+About $134,000 a year for every $135,000 you earn in Cary, NC, based on overall prices.
+
+### Is property tax higher in Pittsburgh, PA?
+
+Yes. Owners in Pittsburgh, PA pay about 0.89% of the home value a year, against 0.71% in Cary, NC.
+
+### How far is Pittsburgh, PA from Cary, NC?
+
+About 328 miles in a straight line. Driving distance is longer.
+
+Sources: asking rents from homes listed on December 18, 2026; U.S. Census Bureau, American Community Survey 5-year estimates (2020–2024); population estimates for July 1, 2025; Bureau of Economic Analysis, Regional Price Parities (2024).
+
+- Ver en español
+Original page with full data and charts: https://www.aptologia.com/us/moving/cary-nc-to-pittsburgh-pa
+
+Aptología
