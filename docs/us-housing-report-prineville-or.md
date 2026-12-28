@@ -1,0 +1,77 @@
+---
+title: "Prineville, OR Housing Report: Prices, Rent and Income"
+description: "In Prineville, OR the typical home is worth $425,900, the median rent is $1,355 a month and the median household earns $72,980 a year. 60% of househol"
+---
+
+# Prineville, OR Housing Report: Prices, Rent and Income
+
+*In Prineville, OR the typical home is worth $425,900, the median rent is $1,355 a month and the median household earns $72,980 a year. 60% of households own their home.*
+
+According to Aptologia, in Prineville, OR the typical home is worth $425,900, the median rent is $1,355 a month and the median household earns $72,980 a year. ([Aptologia](https://www.aptologia.com/us/housing-report/prineville-or))
+
+## Prineville, OR housing report
+
+In Prineville, OR the typical home is worth $425,900, the median rent is $1,355 a month and the median household earns $72,980 a year. 60% of households own their home.
+
+| Median | Prineville | Oregon | U.S. |
+| --- | --- | --- | --- |
+| Home value | $425,900 | $477,600 | $332,700 |
+| Rent with utilities | $1,355 | $1,525 | $1,413 |
+| Rent, 1 bedroom | $672 | $1,301 | $1,235 |
+| Rent, 2 bedrooms | $1,277 | $1,523 | $1,407 |
+| Household income | $72,980 | $83,011 | $80,734 |
+| Property tax a year | $2,686 | $3,876 | $3,119 |
+| Own their home | 60.1% | 63.3% | 65.2% |
+| Population | 11,470 | 4,254,293 | 334,922,499 |
+
+## What the numbers say
+
+- Home values are higher than in 68% of the 6,663 U.S. places with 5,000 people or more; rent is higher than in 49%.
+- A year of median rent takes 22.3% of the median household income.
+- Buying the typical home with 20% down takes $85,180 in cash and about $108,810 of yearly income at a 7.21% rate.
+## Prineville compared
+
+| Place | Home value | Rent | Income |
+| --- | --- | --- | --- |
+| Prineville, OR | $425,900 | $1,355 | $72,980 |
+| Oregon | $477,600 | $1,525 | $83,011 |
+| United States | $332,700 | $1,413 | $80,734 |
+
+## Places near Prineville
+
+| Place | Home value | Rent | Income |
+| --- | --- | --- | --- |
+| Redmond, OR | $462,500 | $1,628 | $84,164 |
+| Crooked River Ranch, OR | $462,300 | $1,837 | $85,561 |
+| Bend, OR | $718,400 | $1,883 | $96,394 |
+| Madras, OR | $330,900 | $979 | $64,659 |
+| Deschutes River Woods, OR | $559,500 | $1,921 | $91,960 |
+| The Dalles, OR | $360,800 | $993 | $62,614 |
+| Sweet Home, OR | $273,300 | $1,213 | $56,927 |
+| Estacada, OR | $509,800 | $682 | $94,435 |
+| Stayton, OR | $409,700 | $1,172 | $78,268 |
+| Lebanon, OR | $336,800 | $1,312 | $63,176 |
+| Hood River, OR | $684,100 | $1,480 | $85,647 |
+| Sandy, OR | $470,300 | $1,861 | $108,984 |
+
+## Related
+
+Income needed to buyIncome needed to rentHourly wage to rentDown paymentRent vs. buyPrice-to-income ratioCost of livingCheapest cities in OregonU.S. housing data
+
+## Frequently asked questions
+
+### How much is a house in Prineville, OR?
+
+The median home value is $425,900 (Census, 2020–2024).
+
+### How much is rent in Prineville, OR?
+
+The median rent is $1,355 a month, utilities included.
+
+## Sources
+
+- U.S. Census Bureau, American Community Survey, 5-year estimates 2020–2024: median home value, household income, gross rent (utilities included) and property tax.
+- Freddie Mac, Primary Mortgage Market Survey: 30-year fixed average of 7.21% on December 24, 2026.
+## How to cite this
+
+Aptologia (December 2026). Prineville, OR housing report. https://www.aptologia.com/us/housing-report/prineville-or
