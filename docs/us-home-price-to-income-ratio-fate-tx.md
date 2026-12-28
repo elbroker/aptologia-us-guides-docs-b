@@ -1,0 +1,73 @@
+---
+title: "Home Price-to-Income Ratio in Fate, TX: 2.9"
+description: "The typical home in Fate, TX costs 2.9 times the median household income: $384,300 against $132,752 a year. The national ratio is 4.1."
+---
+
+# Home Price-to-Income Ratio in Fate, TX: 2.9
+
+*The typical home in Fate, TX costs 2.9 times the median household income: $384,300 against $132,752 a year. The national ratio is 4.1.*
+
+According to Aptologia, the typical home in Fate, TX costs 2.9 times the median household income: $384,300 against $132,752 a year. ([Aptologia](https://www.aptologia.com/us/home-price-to-income-ratio/fate-tx))
+
+## Home price-to-income ratio in Fate, TX
+
+The typical home in Fate, TX costs 2.9 times the median household income: $384,300 against $132,752 a year. The national ratio is 4.1.
+
+It ranks 1,405 of 6,595 U.S. places with 5,000 people or more, from most to least affordable.
+
+A ratio of 3 means the home costs three full years of income before taxes.
+
+## What income would bring it to each level
+
+| Ratio | Income needed | Home price at today's income |
+| --- | --- | --- |
+| 3 | $128,100 | $398,256 |
+| 4 | $96,075 | $531,008 |
+| 5 | $76,860 | $663,760 |
+| 6 | $64,050 | $796,512 |
+
+## Fate compared
+
+| Place | Home value | Income | Ratio |
+| --- | --- | --- | --- |
+| Fate, TX | $384,300 | $132,752 | 2.9 |
+| Texas | $283,800 | $78,476 | 3.6 |
+| United States | $332,700 | $80,734 | 4.1 |
+
+## Places near Fate
+
+| Place | Home value | Income | Ratio |
+| --- | --- | --- | --- |
+| Rockwall, TX | $411,700 | $115,580 | 3.6 |
+| Royse City, TX | $322,500 | $116,660 | 2.8 |
+| Lavon, TX | $394,300 | $131,303 | 3.0 |
+| Heath, TX | $766,900 | $220,828 | 3.5 |
+| Josephine, TX | $320,200 | $91,000 | 3.5 |
+| Rowlett, TX | $368,800 | $112,081 | 3.3 |
+| Wylie, TX | $387,000 | $119,522 | 3.2 |
+| Sachse, TX | $406,200 | $131,808 | 3.1 |
+| Travis Ranch, TX | $345,400 | $83,801 | 4.1 |
+| Murphy, TX | $555,500 | $175,699 | 3.2 |
+| Sunnyvale, TX | $565,300 | $170,348 | 3.3 |
+| Garland, TX | $270,800 | $76,320 | 3.5 |
+
+## Related
+
+Income needed to buyIncome needed to rentHourly wage to rentDown paymentRent vs. buyHousing reportCost of livingCheapest cities in TexasU.S. housing data
+
+## Frequently asked questions
+
+### Is housing affordable in Fate, TX?
+
+Its ratio of 2.9 is 30% lower than in the United States.
+
+### How is the ratio calculated?
+
+Median home value divided by median household income: $384,300 ÷ $132,752 = 2.9.
+
+## Sources
+
+- U.S. Census Bureau, American Community Survey, 5-year estimates 2020–2024: median home value, household income, gross rent (utilities included) and property tax.
+## How to cite this
+
+Aptologia (December 2026). Home price-to-income ratio in Fate, TX. https://www.aptologia.com/us/home-price-to-income-ratio/fate-tx

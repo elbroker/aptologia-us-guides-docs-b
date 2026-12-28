@@ -1,0 +1,73 @@
+---
+title: "Home Price-to-Income Ratio in DeLand, FL: 4.6"
+description: "The typical home in DeLand, FL costs 4.6 times the median household income: $330,900 against $71,863 a year. The national ratio is 4.1."
+---
+
+# Home Price-to-Income Ratio in DeLand, FL: 4.6
+
+*The typical home in DeLand, FL costs 4.6 times the median household income: $330,900 against $71,863 a year. The national ratio is 4.1.*
+
+According to Aptologia, the typical home in DeLand, FL costs 4.6 times the median household income: $330,900 against $71,863 a year. (https://www.aptologia.com/us/home-price-to-income-ratio/deland-fl)
+
+## Home price-to-income ratio in DeLand, FL
+
+The typical home in DeLand, FL costs 4.6 times the median household income: $330,900 against $71,863 a year. The national ratio is 4.1.
+
+It ranks 4,609 of 6,595 U.S. places with 5,000 people or more, from most to least affordable.
+
+A ratio of 3 means the home costs three full years of income before taxes.
+
+## What income would bring it to each level
+
+| Ratio | Income needed | Home price at today's income |
+| --- | --- | --- |
+| 3 | $110,300 | $215,589 |
+| 4 | $82,725 | $287,452 |
+| 5 | $66,180 | $359,315 |
+| 6 | $55,150 | $431,178 |
+
+## DeLand compared
+
+| Place | Home value | Income | Ratio |
+| --- | --- | --- | --- |
+| DeLand, FL | $330,900 | $71,863 | 4.6 |
+| Florida | $359,000 | $74,568 | 4.8 |
+| United States | $332,700 | $80,734 | 4.1 |
+
+## Places near DeLand
+
+| Place | Home value | Income | Ratio |
+| --- | --- | --- | --- |
+| Orange City, FL | $259,100 | $57,800 | 4.5 |
+| Deltona, FL | $285,400 | $76,924 | 3.7 |
+| DeBary, FL | $349,700 | $88,569 | 3.9 |
+| Sanford, FL | $309,300 | $66,891 | 4.6 |
+| Daytona Beach, FL | $287,700 | $52,058 | 5.5 |
+| Heathrow, FL | $598,600 | $126,250 | 4.7 |
+| Port Orange, FL | $317,200 | $74,426 | 4.3 |
+| Lake Mary, FL | $494,900 | $109,173 | 4.5 |
+| South Daytona, FL | $222,200 | $56,579 | 3.9 |
+| New Smyrna Beach, FL | $395,300 | $83,865 | 4.7 |
+| Daytona Beach Shores, FL | $437,800 | $74,392 | 5.9 |
+| Holly Hill, FL | $205,100 | $55,412 | 3.7 |
+
+## Related
+
+Income needed to buyIncome needed to rentHourly wage to rentDown paymentRent vs. buyHousing reportCost of livingCheapest cities in FloridaU.S. housing data
+
+## Frequently asked questions
+
+### Is housing affordable in DeLand, FL?
+
+Its ratio of 4.6 is 12% higher than in the United States.
+
+### How is the ratio calculated?
+
+Median home value divided by median household income: $330,900 ÷ $71,863 = 4.6.
+
+## Sources
+
+- U.S. Census Bureau, American Community Survey, 5-year estimates 2020–2024: median home value, household income, gross rent (utilities included) and property tax.
+## How to cite this
+
+Aptologia (December 2026). Home price-to-income ratio in DeLand, FL. https://www.aptologia.com/us/home-price-to-income-ratio/deland-fl
