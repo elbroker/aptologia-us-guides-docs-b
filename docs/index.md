@@ -1,3 +1,23 @@
 # Aptologia Housing Guides
 
 Housing guides and data pages from aptologia.com.
+- [Bayonne, NJ: el 18.4% tarda una hora o más en llegar al trabajo](us-estudios-de-vivienda-viajes-de-una-hora-al-trabajo-bayonne-nj)
+- [Baytown, TX: el 7.5% tarda una hora o más en llegar al trabajo](us-estudios-de-vivienda-viajes-de-una-hora-al-trabajo-baytown-tx)
+- [Condado de Beaufort, SC: el 6.4% tarda una hora o más en llegar al trabajo](us-estudios-de-vivienda-viajes-de-una-hora-al-trabajo-beaufort-county-sc)
+- [Beaumont, CA: el 19.1% tarda una hora o más en llegar al trabajo](us-estudios-de-vivienda-viajes-de-una-hora-al-trabajo-beaumont-ca)
+- [Beaumont, TX: el 4.0% tarda una hora o más en llegar al trabajo](us-estudios-de-vivienda-viajes-de-una-hora-al-trabajo-beaumont-tx)
+- [Condado de Beaver, PA: el 6.7% tarda una hora o más en llegar al trabajo](us-estudios-de-vivienda-viajes-de-una-hora-al-trabajo-beaver-county-pa)
+- [Beaverton, OR: el 5.0% tarda una hora o más en llegar al trabajo](us-estudios-de-vivienda-viajes-de-una-hora-al-trabajo-beaverton-or)
+- [Bel Air South, MD: el 9.7% tarda una hora o más en llegar al trabajo](us-estudios-de-vivienda-viajes-de-una-hora-al-trabajo-bel-air-south-md)
+- [Condado de Bell, TX: el 8.7% tarda una hora o más en llegar al trabajo](us-estudios-de-vivienda-viajes-de-una-hora-al-trabajo-bell-county-tx)
+- [Bellevue, NE: el 2.3% tarda una hora o más en llegar al trabajo](us-estudios-de-vivienda-viajes-de-una-hora-al-trabajo-bellevue-ne)
+- [Bellevue, WA: el 5.1% tarda una hora o más en llegar al trabajo](us-estudios-de-vivienda-viajes-de-una-hora-al-trabajo-bellevue-wa)
+- [Bellflower, CA: el 10.2% tarda una hora o más en llegar al trabajo](us-estudios-de-vivienda-viajes-de-una-hora-al-trabajo-bellflower-ca)
+- [Bellingham, WA: el 4.0% tarda una hora o más en llegar al trabajo](us-estudios-de-vivienda-viajes-de-una-hora-al-trabajo-bellingham-wa)
+- [Bend, OR: el 1.9% tarda una hora o más en llegar al trabajo](us-estudios-de-vivienda-viajes-de-una-hora-al-trabajo-bend-or)
+- [Condado de Benton, AR: el 3.2% tarda una hora o más en llegar al trabajo](us-estudios-de-vivienda-viajes-de-una-hora-al-trabajo-benton-county-ar)
+- [Condado de Benton, WA: el 5.4% tarda una hora o más en llegar al trabajo](us-estudios-de-vivienda-viajes-de-una-hora-al-trabajo-benton-county-wa)
+- [Bentonville, AR: el 2.5% tarda una hora o más en llegar al trabajo](us-estudios-de-vivienda-viajes-de-una-hora-al-trabajo-bentonville-ar)
+- [Condado de Bergen, NJ: el 16.3% tarda una hora o más en llegar al trabajo](us-estudios-de-vivienda-viajes-de-una-hora-al-trabajo-bergen-county-nj)
+- [Berkeley, CA: el 11.6% tarda una hora o más en llegar al trabajo](us-estudios-de-vivienda-viajes-de-una-hora-al-trabajo-berkeley-ca)
+- [Condado de Berkeley, SC: el 9.5% tarda una hora o más en llegar al trabajo](us-estudios-de-vivienda-viajes-de-una-hora-al-trabajo-berkeley-county-sc)
