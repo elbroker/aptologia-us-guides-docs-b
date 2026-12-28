@@ -1,0 +1,73 @@
+---
+title: "Home Price-to-Income Ratio in Carlisle, PA: 3.6"
+description: "The typical home in Carlisle, PA costs 3.6 times the median household income: $224,100 against $61,720 a year. The national ratio is 4.1."
+---
+
+# Home Price-to-Income Ratio in Carlisle, PA: 3.6
+
+*The typical home in Carlisle, PA costs 3.6 times the median household income: $224,100 against $61,720 a year. The national ratio is 4.1.*
+
+According to Aptologia, the typical home in Carlisle, PA costs 3.6 times the median household income: $224,100 against $61,720 a year. ([Home Price-to-Income Ratio in Carlisle, PA: 3.6](https://www.aptologia.com/us/home-price-to-income-ratio/carlisle-pa))
+
+## Home price-to-income ratio in Carlisle, PA
+
+The typical home in Carlisle, PA costs 3.6 times the median household income: $224,100 against $61,720 a year. The national ratio is 4.1.
+
+It ranks 3,031 of 6,595 U.S. places with 5,000 people or more, from most to least affordable.
+
+A ratio of 3 means the home costs three full years of income before taxes.
+
+## What income would bring it to each level
+
+| Ratio | Income needed | Home price at today's income |
+| --- | --- | --- |
+| 3 | $74,700 | $185,160 |
+| 4 | $56,025 | $246,880 |
+| 5 | $44,820 | $308,600 |
+| 6 | $37,350 | $370,320 |
+
+## Carlisle compared
+
+| Place | Home value | Income | Ratio |
+| --- | --- | --- | --- |
+| Carlisle, PA | $224,100 | $61,720 | 3.6 |
+| Pennsylvania | $254,500 | $77,971 | 3.3 |
+| United States | $332,700 | $80,734 | 4.1 |
+
+## Places near Carlisle
+
+| Place | Home value | Income | Ratio |
+| --- | --- | --- | --- |
+| Schlusser, PA | $241,000 | $92,234 | 2.6 |
+| Mechanicsburg, PA | $241,200 | $84,421 | 2.9 |
+| Camp Hill, PA | $316,300 | $115,761 | 2.7 |
+| Enola, PA | $171,700 | $72,135 | 2.4 |
+| Lower Allen, PA | $263,200 | $88,533 | 3.0 |
+| New Cumberland, PA | $244,500 | $82,154 | 3.0 |
+| Harrisburg, PA | $124,200 | $48,099 | 2.6 |
+| Steelton, PA | $134,800 | $58,194 | 2.3 |
+| Shippensburg, PA | $177,700 | $51,503 | 3.5 |
+| Progress, PA | $202,500 | $73,030 | 2.8 |
+| Colonial Park, PA | $231,100 | $73,105 | 3.2 |
+| Rutherford, PA | $214,200 | $83,636 | 2.6 |
+
+## Related
+
+Income needed to buyIncome needed to rentHourly wage to rentDown paymentRent vs. buyHousing reportCost of livingCheapest cities in PennsylvaniaU.S. housing data
+
+## Frequently asked questions
+
+### Is housing affordable in Carlisle, PA?
+
+Its ratio of 3.6 is 12% lower than in the United States.
+
+### How is the ratio calculated?
+
+Median home value divided by median household income: $224,100 ÷ $61,720 = 3.6.
+
+## Sources
+
+- U.S. Census Bureau, American Community Survey, 5-year estimates 2020–2024: median home value, household income, gross rent (utilities included) and property tax.
+## How to cite this
+
+Aptologia (December 2026). Home price-to-income ratio in Carlisle, PA. https://www.aptologia.com/us/home-price-to-income-ratio/carlisle-pa

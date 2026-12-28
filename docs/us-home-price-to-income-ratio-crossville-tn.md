@@ -1,0 +1,73 @@
+---
+title: "Home Price-to-Income Ratio in Crossville, TN: 5.0"
+description: "The typical home in Crossville, TN costs 5.0 times the median household income: $246,300 against $48,802 a year. The national ratio is 4.1."
+---
+
+# Home Price-to-Income Ratio in Crossville, TN: 5.0
+
+*The typical home in Crossville, TN costs 5.0 times the median household income: $246,300 against $48,802 a year. The national ratio is 4.1.*
+
+According to Aptologia, the typical home in Crossville, TN costs 5.0 times the median household income: $246,300 against $48,802 a year. (https://www.aptologia.com/us/home-price-to-income-ratio/crossville-tn)
+
+## Home price-to-income ratio in Crossville, TN
+
+The typical home in Crossville, TN costs 5.0 times the median household income: $246,300 against $48,802 a year. The national ratio is 4.1.
+
+It ranks 5,057 of 6,595 U.S. places with 5,000 people or more, from most to least affordable.
+
+A ratio of 3 means the home costs three full years of income before taxes.
+
+## What income would bring it to each level
+
+| Ratio | Income needed | Home price at today's income |
+| --- | --- | --- |
+| 3 | $82,100 | $146,406 |
+| 4 | $61,575 | $195,208 |
+| 5 | $49,260 | $244,010 |
+| 6 | $41,050 | $292,812 |
+
+## Crossville compared
+
+| Place | Home value | Income | Ratio |
+| --- | --- | --- | --- |
+| Crossville, TN | $246,300 | $48,802 | 5.0 |
+| Tennessee | $286,700 | $69,595 | 4.1 |
+| United States | $332,700 | $80,734 | 4.1 |
+
+## Places near Crossville
+
+| Place | Home value | Income | Ratio |
+| --- | --- | --- | --- |
+| Fairfield Glade, TN | $356,800 | $71,682 | 5.0 |
+| Rockwood, TN | $128,700 | $47,791 | 2.7 |
+| Harriman, TN | $153,200 | $44,653 | 3.4 |
+| Kingston, TN | $220,000 | $71,675 | 3.1 |
+| Cookeville, TN | $305,400 | $51,375 | 5.9 |
+| Dayton, TN | $214,900 | $49,719 | 4.3 |
+| Sweetwater, TN | $178,400 | $45,451 | 3.9 |
+| Loudon, TN | $244,200 | $53,650 | 4.6 |
+| Athens, TN | $225,000 | $53,929 | 4.2 |
+| Oak Ridge, TN | $270,200 | $72,311 | 3.7 |
+| Lenoir City, TN | $252,400 | $67,259 | 3.8 |
+| Smithville, TN | $194,200 | $33,192 | 5.9 |
+
+## Related
+
+Income needed to buyIncome needed to rentHourly wage to rentDown paymentRent vs. buyHousing reportCost of livingCheapest cities in TennesseeU.S. housing data
+
+## Frequently asked questions
+
+### Is housing affordable in Crossville, TN?
+
+Its ratio of 5.0 is 22% higher than in the United States.
+
+### How is the ratio calculated?
+
+Median home value divided by median household income: $246,300 ÷ $48,802 = 5.0.
+
+## Sources
+
+- U.S. Census Bureau, American Community Survey, 5-year estimates 2020–2024: median home value, household income, gross rent (utilities included) and property tax.
+## How to cite this
+
+Aptologia (December 2026). Home price-to-income ratio in Crossville, TN. https://www.aptologia.com/us/home-price-to-income-ratio/crossville-tn
