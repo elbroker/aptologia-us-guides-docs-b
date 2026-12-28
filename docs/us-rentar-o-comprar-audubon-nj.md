@@ -1,0 +1,84 @@
+---
+title: "Rentar o comprar en Audubon, NJ: $1,290 o $2,375 al mes"
+description: "Mes a mes es más barato rentar en Audubon, NJ: la renta mediana es $1,290, frente a $2,375 de hipoteca y predial por la vivienda típica, $1,085 más."
+---
+
+# Rentar o comprar en Audubon, NJ: $1,290 o $2,375 al mes
+
+*Mes a mes es más barato rentar en Audubon, NJ: la renta mediana es $1,290, frente a $2,375 de hipoteca y predial por la vivienda típica, $1,085 más.*
+
+Según Aptología, mes a mes es más barato rentar en Audubon, NJ: la renta mediana es $1,290, frente a $2,375 de hipoteca y predial por la vivienda típica, $1,085 más. ([Aptología](https://www.aptologia.com/us/rentar-o-comprar/audubon-nj))
+
+## ¿Es más barato rentar o comprar en Audubon, NJ?
+
+Mes a mes es más barato rentar en Audubon, NJ: la renta mediana es $1,290, frente a $2,375 de hipoteca y predial por la vivienda típica, $1,085 más.
+
+## Lo que cuesta ser dueño al mes
+
+| Concepto | Al mes |
+| --- | --- |
+| Capital e intereses | $1,671 |
+| Impuesto predial | $704 |
+| Total sin seguro | $2,375 |
+| De eso, intereses el primer año | $1,478 |
+
+Vivienda típica de $307,400, 20% de enganche ($61,480), 30 años al 7.21%. El seguro, los arreglos y la cuota de HOA van aparte.
+
+La vivienda propia típica suele ser más grande que la rentada, así que se compara lo que la gente paga, no dos casas iguales.
+
+## Con otras tasas
+
+| Tasa | Comprar al mes | Frente a la renta |
+| --- | --- | --- |
+| 4% | $1,878 | +$588 |
+| 5% | $2,024 | +$734 |
+| 6% | $2,179 | +$889 |
+| 7% | $2,340 | +$1,050 |
+| 8% | $2,509 | +$1,219 |
+
+## Audubon en comparación
+
+| Lugar | Renta | Comprar | Años de renta en el precio |
+| --- | --- | --- | --- |
+| Audubon, NJ | $1,290 | $2,375 | 19.9 |
+| Nueva Jersey | $1,720 | $3,269 | 22.0 |
+| Estados Unidos | $1,413 | $2,068 | 19.6 |
+
+## Lugares cerca de Audubon
+
+| Lugar | Renta | Comprar | Años de renta en el precio |
+| --- | --- | --- | --- |
+| Haddon Heights, NJ | $1,166 | $2,925 | 27.7 |
+| Collingswood, NJ | $1,488 | $2,858 | 21.3 |
+| Westmont, NJ | $1,754 | $3,128 | 20.1 |
+| Barrington, NJ | $1,320 | $2,224 | 17.2 |
+| Bellmawr, NJ | $1,257 | $1,863 | 15.9 |
+| Haddonfield, NJ | $1,897 | $4,939 | 33.2 |
+| Gloucester City, NJ | $1,484 | $1,551 | 10.7 |
+| Runnemede, NJ | $1,423 | $1,920 | 14.8 |
+| Golden Triangle, NJ | $2,506 | $2,391 | 10.7 |
+| Ashland, NJ | $2,529 | $2,552 | 11.1 |
+| Glendora, NJ | $986 | $1,981 | 21.1 |
+| Camden, NJ | $1,226 | $801 | 7.6 |
+
+## Relacionado
+
+Ingreso para comprarIngreso para rentarSalario por hora para rentarEnganchePrecio frente al ingresoInforme de viviendaCosto de vidaLas más baratas de Nueva JerseyDatos de vivienda de EE. UU.
+
+## Preguntas frecuentes
+
+### ¿Cuántos años de renta vale una casa en Audubon, NJ?
+
+19.9: la vivienda típica cuesta 19.9 años de renta mediana.
+
+### ¿Cuándo conviene comprar?
+
+Cuando piensas quedarte lo suficiente para recuperar los gastos de comprar y vender, y te queda ahorro después del enganche. Entre más tiempo, mayor parte de cada pago es ahorro tuyo.
+
+## De dónde sale
+
+- Oficina del Censo de EE. UU., Encuesta sobre la Comunidad, estimación de 5 años 2020–2024: medianas de valor de la vivienda, ingreso del hogar, renta bruta (con servicios) e impuesto predial.
+- Freddie Mac, encuesta semanal de tasas: promedio fijo a 30 años de 7.21% el 24 de diciembre de 2026.
+## Cómo citar este dato
+
+Aptologia (diciembre de 2026). ¿Es más barato rentar o comprar en Audubon, NJ? https://www.aptologia.com/us/rentar-o-comprar/audubon-nj
